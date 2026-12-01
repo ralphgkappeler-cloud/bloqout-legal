@@ -1,4 +1,6 @@
 {
   "_aide": "adGapMinutes = minutes minimum entre deux pubs plein écran (entre 5 et 1440). Lu par l'app à chaque lancement.",
-  "adGapMinutes": 60
+  "adGapMinutes": 60,
+  "_aideNews": "news = actus du bandeau de l'accueil (5 max), sans mise à jour de l'app. Exemple : {\"id\": \"focus-1\", \"title\": {\"FR\": \"Nouveau : Mode Focus\", \"EN\": \"New: Focus mode\"}, \"body\": {\"FR\": \"Mode strict, records, variantes.\", \"EN\": \"Strict mode, records, variations.\"}, \"view\": \"progress\", \"until\": \"2026-12-31\"}. view (facultatif) : progress, quickBlock, schedules, settings, myPlan, coach. until (facultatif) : dernier jour d'affichage. Changer l'id fait réapparaître le bandeau chez ceux qui l'avaient masqué.",
+  "news": []
 }

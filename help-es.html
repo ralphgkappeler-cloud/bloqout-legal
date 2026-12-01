@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayuda — BloqOut</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #000; color: #d8d8d8;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Devanagari", "Noto Sans Arabic", Helvetica, Arial, sans-serif;
+      line-height: 1.6; padding: 40px 20px;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { color: #fff; font-size: 1.8rem; margin: .4em 0 .6em; }
+    h2 { color: #00ffcc; font-size: 1.15rem; margin: 1.8em 0 .5em; }
+    h3 { color: #fff; font-size: 1rem; margin: 1.1em 0 .2em; }
+    p { margin: 0; }
+    a { color: #00ffcc; word-break: break-word; }
+    .back { display: inline-block; margin-bottom: 24px; color: #888; text-decoration: none; }
+    .back:hover { color: #00ffcc; }
+    .langs { color: #888; font-size: .9rem; margin-bottom: 8px; }
+    .langs a { color: #888; margin-inline-end: 10px; }
+    .langs a.on { color: #00ffcc; font-weight: 700; }
+    input[type=search] {
+      width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid #333;
+      background: #111; color: #fff; font-size: 1rem; font-family: inherit;
+    }
+    details { background: #0d0d0d; border: 1px solid #222; border-radius: 12px; margin: 8px 0; }
+    summary { cursor: pointer; padding: 14px 16px; color: #fff; font-weight: 600; list-style-position: inside; }
+    details[open] summary { border-bottom: 1px solid #222; }
+    .body { padding: 2px 16px 16px; }
+    .os { font-size: .75rem; color: #000; background: #00ffcc; border-radius: 6px; padding: 1px 6px; font-weight: 700; vertical-align: middle; }
+    .none { color: #888; display: none; margin-top: 16px; }
+    footer { margin-top: 40px; color: #888; border-top: 1px solid #222; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="./index.html">Volver</a>
+  <div class="langs"><a href="./help.html" hreflang="fr">Français</a> <a href="./help-en.html" hreflang="en">English</a> <a class="on" href="./help-es.html" hreflang="es">Español</a> <a href="./help-de.html" hreflang="de">Deutsch</a> <a href="./help-it.html" hreflang="it">Italiano</a> <a href="./help-ru.html" hreflang="ru">Русский</a> <a href="./help-ar.html" hreflang="ar">العربية</a> <a href="./help-hi.html" hreflang="hi">हिन्दी</a> <a href="./help-pt.html" hreflang="pt">Português</a></div>
+  <h1>❓ Ayuda</h1>
+  <input type="search" id="q" placeholder="Busca: comodín, cámara, sitio…" aria-label="Busca: comodín, cámara, sitio…">
+  <p class="none" id="none">No hay resultados. Prueba con otra palabra.</p>
+<section>
+<h2>Para empezar</h2>
+<details id="base" data-keys="empezar inicio presentación">
+<summary>👋 ¡Te damos la bienvenida! Lo esencial en unas tarjetas</summary>
+<div class="body">
+<h3>🔒 Bloquea lo que te hace perder el tiempo</h3>
+<p>Apps y sitios web, de 3 formas: con un reto, ahora mismo o a ciertas horas. Todo empieza con «+ Bloquear».</p>
+<h3>💪 Un reto para reabrir</h3>
+<p>Flexiones, sentadillas, cálculos, cultura general, acertijos, idiomas… Supera el reto y la app es tuya el tiempo que elegiste (15 min al principio).</p>
+<h3>📏 La cámara cuenta por ti</h3>
+<p>Pon el móvil de pie: a 1 m de tu cabeza más o menos para las flexiones, a 1,5 o 2 m para lo demás. La distancia exacta sale antes de cada reto. Las imágenes no salen de tu móvil.</p>
+<h3>🃏 ¿Sin tiempo o sin cámara?</h3>
+<p>Un comodín supera un reto de golpe. Sin cámara, terminas con cálculos.</p>
+<h3>📊 Progresa</h3>
+<p>Cada esfuerzo da puntos y hace crecer tu racha. La pestaña Entreno tiene los tests de máximo y el coach.</p>
+<h3>🎯 Para ir más lejos <span class="os">iPhone</span></h3>
+<p>Modo Focus para quitar las ayudas, Modo Padres para el móvil de tu hijo. ¿Dudas? Toca «?» arriba en una pantalla, o Ajustes › Ayuda.</p>
+<h3>🎯 Para ir más lejos <span class="os">Android</span></h3>
+<p>Modo Focus para quitar las ayudas, pausa antes del reto… ¿Dudas? Toca «?» arriba en una pantalla, o Ajustes › Ayuda.</p>
+</div>
+</details>
+<details id="why" data-keys="estudio ciencia prueba investigación por qué eficaz">
+<summary>🔬 ¿Por qué funciona BloqOut?</summary>
+<div class="body">
+<h3>🧱 Un obstáculo antes de abrir</h3>
+<p>Añadir un pequeño obstáculo antes de abrir una app (unos segundos de espera) redujo un 57 % las veces que se abría, en 6 semanas.<br>Fuente: Grüning et al., PNAS, 2023</p>
+<h3>📵 Menos internet, más atención</h3>
+<p>Bloquear internet en el móvil durante 2 semanas mejoró la atención, el ánimo y el bienestar de los participantes. Su atención mejoró tanto como si hubiera rejuvenecido 10 años.<br>Fuente: Castelo et al., PNAS Nexus, 2025</p>
+<h3>⏱️ Con 30 minutos basta</h3>
+<p>Limitar las redes sociales a 30 minutos al día durante 3 semanas redujo la soledad y los síntomas de depresión en estudiantes.<br>Fuente: Hunt et al., University of Pennsylvania, 2018</p>
+<h3>🗓️ Una semana que lo cambia todo</h3>
+<p>Una sola semana sin redes sociales bastó para mejorar el bienestar y reducir la ansiedad y los síntomas de depresión.<br>Fuente: Lambert et al., University of Bath, 2022</p>
+<h3>❤️ Las flexiones y el corazón</h3>
+<p>En bomberos seguidos durante 10 años, quienes hacían más de 40 flexiones tenían un riesgo de problemas cardíacos un 96 % menor que quienes hacían menos de 10.<br>Fuente: Yang et al., Harvard, JAMA Network Open, 2019</p>
+<h3>🏃 Moverse cada día</h3>
+<p>La OMS recomienda al menos 1 hora de actividad física al día entre los 5 y los 17 años, y al menos 2 h 30 min a la semana para los adultos.<br>Fuente: OMS, 2020</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Bloquear</h2>
+<details id="block-challenge" data-keys="bloquear crear nuevo bloqueo">
+<summary>💪 ¿Cómo bloqueo una app con un reto?</summary>
+<div class="body">
+<h3>➕ Elige la app</h3>
+<p>«+ Bloquear» › «Con un reto» y elige la app o el sitio. En el plan gratis: 3 apps o sitios en total.</p>
+<h3>💪 Elige el reto</h3>
+<p>En el suelo o de pie (contados por la cámara), o sin cámara: cálculos, cultura general, acertijos, idioma… Y cuántos, por ejemplo 20 flexiones.</p>
+<h3>⏱️ Ajusta los tiempos</h3>
+<p>Cuánto tiempo puedes usar la app después del reto (de 15 min a 24 h) y, si quieres, un tiempo límite para superarlo (vacío = sin cronómetro).</p>
+<h3>🔓 Abre la app bloqueada <span class="os">iPhone</span></h3>
+<p>Sale la pantalla de bloqueo de Apple: toca su botón, luego la notificación, y se abre tu reto.</p>
+<h3>🔓 Abre la app bloqueada <span class="os">Android</span></h3>
+<p>BloqOut se pone delante con tu reto. Supéralo y la app se abre sola.</p>
+</div>
+</details>
+<details id="block-now" data-keys="bloquear ahora estudiar examen duración">
+<summary>🛑 ¿Cómo lo bloqueo todo ya, sin reto?</summary>
+<div class="body">
+<h3>🛑 Bloquear ahora</h3>
+<p>«+ Bloquear» › «Ahora, sin reto»: elige las apps y la duración, de 15 min a 8 semanas.</p>
+<h3>⏳ 2 minutos para cambiar de idea</h3>
+<p>Puedes cancelar durante 2 minutos. Después queda fijado: ningún reto ni comodín lo desbloquea antes del final.</p>
+<h3>➕ Alargarlo</h3>
+<p>Volver a lanzar un bloqueo en curso solo puede alargarlo, nunca acortarlo.</p>
+</div>
+</details>
+<details id="schedules" data-keys="horario franja noche automático horas">
+<summary>🕒 ¿Cómo bloqueo a ciertas horas?</summary>
+<div class="body">
+<h3>🕒 Un horario</h3>
+<p>«+ Bloquear» › «A ciertas horas»: inicio, fin y días. Por ejemplo de 22:00 a 7:00, de lunes a viernes.</p>
+<h3>🤖 Sin hacer nada</h3>
+<p>Tus apps se bloquean y se desbloquean solas a las horas elegidas, cada día.</p>
+<h3>🔒 Sin trampas</h3>
+<p>Mientras dura, no puedes apagarlo, cambiarlo ni borrarlo. Ningún reto lo quita.</p>
+</div>
+</details>
+<details id="sites" data-keys="sitio web internet navegador safari chrome youtube porno dirección">
+<summary>🌐 ¿Cómo bloqueo un sitio web?</summary>
+<div class="body">
+<h3>🌐 El botón Sitios web</h3>
+<p>En un bloqueo, toca «🌐 Sitios web»: marca una categoría (redes sociales, juegos, vídeo) o escribe una dirección como youtube.com. Las categorías piden una extensión.</p>
+<h3>🧭 El navegador sigue libre</h3>
+<p>Solo se bloquea el sitio, no el navegador. El reto lo desbloquea igual que una app.</p>
+<h3>🔞 Sitios porno</h3>
+<p>Un interruptor los bloquea para siempre, sin reto posible. Gratis.</p>
+<h3>📏 El límite de Apple <span class="os">iPhone</span></h3>
+<p>Unos 50 sitios en total para toda la app: por encima, Apple lo apagaría todo, así que BloqOut te para antes.</p>
+<h3>🔎 Más amplio en Android <span class="os">Android</span></h3>
+<p>Escribe «.io» para todos los sitios .io, o una palabra como «casino» para todos los que la contengan. Activa «BloqOut – sites» en Accesibilidad.</p>
+</div>
+</details>
+<details id="edit-block" data-keys="editar cambiar borrar eliminar tarjeta">
+<summary>✏️ ¿Cómo cambio o borro un bloqueo?</summary>
+<div class="body">
+<h3>✏️ Editar o ✕</h3>
+<p>En la tarjeta del bloqueo, en el inicio: «Editar», o ✕ para borrarlo.</p>
+<h3>💪 Primero el reto</h3>
+<p>Si la app está bloqueada, primero hay que superar su reto. Si no, hacer trampa sería demasiado fácil.</p>
+<h3>🔓 ¿Bloqueada o no?</h3>
+<p>La tarjeta te dice si la app está 🔒 bloqueada o 🔓 desbloqueada ahora mismo.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Mi reto</h2>
+<details id="camera" data-keys="cámara colocación distancia ángulo posición voz">
+<summary>📏 ¿Dónde pongo el móvil para la cámara?</summary>
+<div class="body">
+<h3>📏 Flexiones: a 1 m más o menos</h3>
+<p>Móvil de pie en el suelo (contra una pared, una botella…), a 1 m de tu cabeza más o menos. En plancha, se te tienen que ver la cabeza, los hombros y los brazos.</p>
+<h3>📏 Lo demás: a 1,5 o 2 m</h3>
+<p>Móvil de pie a 1,5 o 2 m, con todo el cuerpo en la imagen. Sentadillas: a 1 m más o menos si el móvil está en una silla. La distancia exacta sale antes de cada reto.</p>
+<h3>💪 El lado correcto</h3>
+<p>De lado: zancadas, sentadilla en pared, fondos, abdominales, plancha, escaladores. Burpees: de frente o de lado. De frente: lo demás. Móvil un poco inclinado hacia atrás.</p>
+<h3>💡 Buena luz</h3>
+<p>Una habitación luminosa, sin ventana detrás de ti. Un mensaje en pantalla te dice qué corregir.</p>
+<h3>🔊 Cuenta en voz alta</h3>
+<p>Incluso en silencio. Toca 🔊 para quitar la voz. Las imágenes no salen de tu móvil.</p>
+</div>
+</details>
+<details id="sequence" data-keys="encadenar varios ejercicios circuito">
+<summary>🔗 ¿Cómo encadeno varios ejercicios?</summary>
+<div class="body">
+<h3>🔗 Añade un ejercicio</h3>
+<p>En el formulario, debajo de la cantidad: «➕ Añadir otro ejercicio después». De 2 a 4 ejercicios, por ejemplo 20 flexiones y luego 20 sentadillas.</p>
+<h3>📏 Un bloque tras otro</h3>
+<p>Entre dos ejercicios, la cámara vuelve a su pantalla de inicio: recoloca el móvil y toca «Comenzar». El cronómetro sigue.</p>
+<h3>🧩 Extensión Retos</h3>
+<p>Encadenar ejercicios forma parte de la Extensión Retos.</p>
+</div>
+</details>
+<details id="no-camera" data-keys="sin cámara cálculos nariz alternativa">
+<summary>🙈 No puedo usar la cámara</summary>
+<div class="body">
+<h3>🧮 Terminar con cálculos</h3>
+<p>En la pantalla del reto: «¿Sin cámara? Termina con cálculos». Un cálculo por cada repetición que falte.</p>
+<h3>👃 Flexiones con la nariz</h3>
+<p>Móvil plano en el suelo, bajo tu cara: toca el círculo con la nariz en cada flexión. Una vez al día.</p>
+<h3>🚫 No siempre se puede <span class="os">iPhone</span></h3>
+<p>El Modo Focus o el Modo Padres pueden quitar estas alternativas.</p>
+<h3>🚫 No siempre se puede <span class="os">Android</span></h3>
+<p>El Modo Focus puede quitar estas alternativas.</p>
+</div>
+</details>
+<details id="mental" data-keys="acertijos adivinanzas series anagramas mates preguntas cultura general geografía historia">
+<summary>🧠 Acertijos y cálculos: ¿cómo funciona?</summary>
+<div class="body">
+<h3>🧠 Retos para la cabeza</h3>
+<p>Cálculos, cultura general, acertijos, adivinanzas, series, anagramas, mates del colegio hasta bachillerato. En el plan gratis: sumas, multiplicaciones y cultura general.</p>
+<h3>🔘 4 opciones, luego a escribir</h3>
+<p>Acertijos, adivinanzas, anagramas: 4 opciones al principio del reto, luego escribes la respuesta. Una pequeña falta vale («¡Casi!»).</p>
+<h3>✅ Nada se envía solo</h3>
+<p>Tocas una respuesta y luego «Validar»; una respuesta escrita se envía con «Verificar». Tras un cálculo fallado, un truco te enseña cómo hacerlo.</p>
+<h3>🌍 Cultura general</h3>
+<p>8 temas, de la historia a los videojuegos: siempre 4 opciones. Tras «Validar», aparece la respuesta correcta con una explicación, y luego «Siguiente». El cronómetro sigue. Elegir los temas: Extensión Retos.</p>
+</div>
+</details>
+<details id="jokers" data-keys="comodín saltar anuncio">
+<summary>🃏 ¿Para qué sirven los comodines?</summary>
+<div class="body">
+<h3>🃏 Saltar un reto</h3>
+<p>Un comodín supera el reto de golpe. Sin puntos ni racha: es para imprevistos de verdad.</p>
+<h3>📅 ¿Cuántos?</h3>
+<p>Gratis: 1 al día, +1 viendo un anuncio (una vez cada 24 h). Con una extensión: 2 al día. No se acumulan.</p>
+<h3>🚫 A veces se quitan <span class="os">iPhone</span></h3>
+<p>El Modo Focus o el Modo Padres pueden quitarlos.</p>
+<h3>🚫 A veces se quitan <span class="os">Android</span></h3>
+<p>El Modo Focus puede quitarlos.</p>
+</div>
+</details>
+<details id="daily" data-keys="reto del día diario bonus puntos">
+<summary>🎯 ¿Qué es el reto del día?</summary>
+<div class="body">
+<h3>🎯 Un reto al día</h3>
+<p>En el inicio, tarjeta «Hoy»: un ejercicio distinto cada día, el mismo para todos.</p>
+<h3>🎁 Gratis</h3>
+<p>Incluso un ejercicio de pago es gratis ese día. Si lo superas: puntos de nivel extra y tu racha sube.</p>
+<h3>🚫 Sin comodín</h3>
+<p>No hay comodín para el reto del día: se hace de verdad, una vez al día.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>¿Algún problema?</h2>
+<details id="cam-problem" data-keys="cámara no cuenta no funciona error flexiones sentadillas">
+<summary>📷 La cámara no cuenta mis repeticiones</summary>
+<div class="body">
+<h3>👀 Todo el cuerpo en la imagen</h3>
+<p>Aléjate: cabeza, manos y pies tienen que verse. El esqueleto dibujado en pantalla muestra lo que ve la cámara.</p>
+<h3>↕️ Hasta el final</h3>
+<p>Una repetición solo cuenta si bajas y subes de verdad. Un mensaje te dice qué falla.</p>
+<h3>📐 El ángulo correcto</h3>
+<p>Flexiones: frente al móvil. Plancha, abdominales, escaladores: de lado. La luz delante de ti, no detrás.</p>
+<h3>🧮 ¿Sigue sin contar?</h3>
+<p>Termina con cálculos: el enlace está en la pantalla del reto.</p>
+</div>
+</details>
+<details id="not-blocked" data-keys="no funciona no bloquea permiso">
+<summary>🔓 Mi app no se bloquea</summary>
+<div class="body">
+<h3>⚙️ El acceso a Tiempo de uso <span class="os">iPhone</span></h3>
+<p>BloqOut lo necesita para bloquear lo que sea. Se pide al crear tu primer bloqueo.</p>
+<h3>⚙️ Los permisos <span class="os">Android</span></h3>
+<p>BloqOut necesita «Acceso al uso» y «Mostrar sobre otras apps». Sin ellos, no se bloquea nada.</p>
+<h3>🔓 ¿Desbloqueada por un reto?</h3>
+<p>Tras un reto, la app queda libre el tiempo elegido. Mira su tarjeta en el inicio.</p>
+<h3>🌐 ¿Un sitio web? <span class="os">Android</span></h3>
+<p>Hace falta el servicio «BloqOut – sites» en Ajustes › Accesibilidad. Si está apagado, los sitios no se bloquean.</p>
+<h3>📞 Nunca bloqueados <span class="os">Android</span></h3>
+<p>Teléfono, llamadas de emergencia, Ajustes y pantalla de inicio nunca se bloquean, por tu seguridad.</p>
+</div>
+</details>
+<details id="cant-edit" data-keys="editar borrar fijado rechazado">
+<summary>🔒 No puedo cambiar un bloqueo</summary>
+<div class="body">
+<h3>💪 La app está bloqueada</h3>
+<p>Primero supera su reto (o usa un comodín). Después ya puedes cambiarlo.</p>
+<h3>🕒 Un bloqueo en curso</h3>
+<p>Un horario en curso, o «Bloquear ahora» pasados sus 2 minutos, no se cambia antes del final.</p>
+<h3>🎯 El Modo Focus</h3>
+<p>Con «Bloqueos fijados», no se cambia nada mientras esté activo.</p>
+<h3>🔢 El Modo Padres <span class="os">iPhone</span></h3>
+<p>Se pide el código parental.</p>
+</div>
+</details>
+<details id="purchases" data-keys="compra suscripción pagado restaurar">
+<summary>💳 He pagado pero sigue bloqueado</summary>
+<div class="body">
+<h3>🔄 Restaurar compras <span class="os">iPhone</span></h3>
+<p>Ajustes › Mi Plan › «Restaurar compras», con el mismo ID de Apple de la compra.</p>
+<h3>🔄 Restaurar compras <span class="os">Android</span></h3>
+<p>Ajustes › Mi Plan › «Restaurar compras», con la misma cuenta de Google de la compra.</p>
+<h3>⏳ Compra pendiente</h3>
+<p>En una cuenta infantil, la compra espera la aprobación de un padre. Se activa en cuanto la acepta.</p>
+</div>
+</details>
+<details id="new-phone" data-keys="copia exportar restaurar nuevo móvil datos">
+<summary>📱 Me cambio de móvil</summary>
+<div class="body">
+<h3>💾 Exporta tus datos</h3>
+<p>Ajustes › Copia de seguridad › «Exportar mis datos» y guarda el archivo (notas, correo, nube…).</p>
+<h3>📥 Restáuralos</h3>
+<p>En el móvil nuevo: Ajustes › Copia de seguridad, pega el contenido y toca «Restaurar».</p>
+<h3>ℹ️ Lo que vuelve</h3>
+<p>Estadísticas, niveles, coach e idiomas. Los bloqueos solo vuelven si el móvil no tiene ninguno. Los comodines, no.</p>
+<h3>📱 Las apps <span class="os">iPhone</span></h3>
+<p>Vuelve a elegir las apps de tus bloqueos con «Editar» (Apple no las transfiere).</p>
+</div>
+</details>
+<details id="notif" data-keys="notificación botón pantalla bloqueo">
+<summary>🔔 El botón de la pantalla de bloqueo no me lleva al reto <span class="os">iPhone</span></summary>
+<div class="body">
+<h3>🔔 Hacen falta las notificaciones</h3>
+<p>El botón de la pantalla de bloqueo de Apple te envía una notificación: tócala y se abre tu reto.</p>
+<h3>⚙️ Reactívalas</h3>
+<p>Ajustes › 🔔 Notificaciones › «Activar notificaciones». Si no, abre BloqOut a mano: tu reto te espera.</p>
+</div>
+</details>
+<details id="android-perms" data-keys="permiso accesibilidad acceso uso">
+<summary>⚙️ ¿Qué permisos en Android? <span class="os">Android</span></summary>
+<div class="body">
+<h3>📊 Acceso al uso</h3>
+<p>Para saber qué app está abierta, y nada más.</p>
+<h3>🪟 Mostrar sobre otras apps</h3>
+<p>Para enseñar tu reto delante de la app bloqueada.</p>
+<h3>🌐 BloqOut – sites</h3>
+<p>Solo para los sitios web: lee la barra de direcciones de los navegadores. No se guarda ni se envía nada.</p>
+<h3>🔔 Notificación fija</h3>
+<p>Una notificación de BloqOut se queda visible: muestra que la protección funciona.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Idiomas</h2>
+<details id="languages" data-keys="idioma inglés francés vocabulario nivel lección">
+<summary>🌍 ¿Cómo funcionan los idiomas?</summary>
+<div class="body">
+<h3>🌍 8 idiomas</h3>
+<p>Inglés, español, alemán, italiano, ruso, árabe, hindi, portugués. Elige «Idioma» como reto: vocabulario, verbos, frases… Con la Extensión Idioma.</p>
+<h3>📶 Niveles A1 a C2</h3>
+<p>Elige tu nivel o haz el test. Con un 80 % de aciertos en 30 preguntas, subes de nivel.</p>
+<h3>📖 Minilección</h3>
+<p>Actívala para ver una explicación antes de cada pregunta. El cronómetro se para mientras tanto.</p>
+</div>
+</details>
+<details id="lang-test" data-keys="test nivel idioma">
+<summary>🎯 ¿Cómo sé mi nivel de idioma?</summary>
+<div class="body">
+<h3>🎯 Un test de 10 preguntas</h3>
+<p>Al elegir el idioma: «¿No lo sabes? Test de 10 preguntas».</p>
+<h3>↕️ Se adapta</h3>
+<p>Si aciertas, la siguiente es más difícil; si fallas, más fácil. Tu nivel se guarda y puedes cambiarlo cuando quieras.</p>
+</div>
+</details>
+<details id="lang-review" data-keys="repaso palabras falladas aprendidas">
+<summary>🔁 ¿Vuelven las palabras falladas?</summary>
+<div class="body">
+<h3>🔁 Sí, para que las recuerdes</h3>
+<p>Una palabra fallada vuelve 3 preguntas después, luego al día siguiente, a los 3 días y a los 7.</p>
+<h3>✅ Aprendida</h3>
+<p>Si la aciertas cada vez, queda aprendida. Tus palabras aprendidas y por repasar están en Progreso › Mis idiomas.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Entreno y progreso</h2>
+<details id="max-test" data-keys="récord máximo test">
+<summary>🏁 ¿Qué es un test de máximo?</summary>
+<div class="body">
+<h3>🏁 Tu récord</h3>
+<p>Pestaña Entreno: haz todas las repeticiones seguidas que puedas y toca «He terminado».</p>
+<h3>📈 ¿Para qué sirve?</h3>
+<p>Para ver tu progreso y que el coach empiece desde tu nivel real. Flexiones gratis, los demás ejercicios con la Extensión Retos.</p>
+</div>
+</details>
+<details id="coach" data-keys="coach programa entreno sesión">
+<summary>📅 ¿Cómo funciona el coach?</summary>
+<div class="body">
+<h3>📅 Un programa para ti</h3>
+<p>Objetivo, nivel, días, duración (4 a 12 semanas): el coach prepara tus sesiones. Con el Coach Deportivo.</p>
+<h3>🏁 Test inicial</h3>
+<p>Haz antes tus tests de máximo: el programa parte de tu nivel real.</p>
+<h3>💬 Se adapta</h3>
+<p>Al final de la semana, di si fue fácil, bien o duro: la semana siguiente se ajusta.</p>
+<h3>🔒 Bloquear hasta la sesión</h3>
+<p>Si quieres, algunas apps quedan bloqueadas los días de entreno hasta que hagas la sesión.</p>
+</div>
+</details>
+<details id="hundred" data-keys="100 cien flexiones programa">
+<summary>💯 ¿Qué es el programa 100 flexiones?</summary>
+<div class="body">
+<h3>💯 100 flexiones seguidas</h3>
+<p>18 sesiones en 6 semanas, por series. En la pestaña Entreno, con el Coach Deportivo.</p>
+<h3>📈 A tu nivel</h3>
+<p>El punto de partida depende de tu test de máximo. Solo avanzas si superas la sesión.</p>
+</div>
+</details>
+<details id="progress" data-keys="puntos nivel título racha compartir">
+<summary>⭐ Nivel, títulos y racha: ¿cómo funciona?</summary>
+<div class="body">
+<h3>⭐ Puntos</h3>
+<p>Cada flexión, sentadilla o respuesta correcta da puntos. Los puntos suben tu nivel.</p>
+<h3>🏅 Títulos</h3>
+<p>De Novato a Mítico. Progreso › «Ver todos los títulos». Puedes compartir tu nivel como imagen.</p>
+<h3>🔥 Tu racha</h3>
+<p>Un reto superado al día hace crecer tu racha. Un día sin: un escudo de racha 🛡️ la salva automáticamente (1 cada 7 días, 2 como máximo); si no, vuelve a cero. Los comodines no cuentan.</p>
+<h3>📊 Resumen del domingo</h3>
+<p>Cada domingo a la hora de tu recordatorio (19:00 por defecto, se cambia en Ajustes), una notificación resume tu semana (si los recordatorios están activados).</p>
+</div>
+</details>
+<details id="reserve" data-keys="reserva depósito minutos banco recargar salud caminar">
+<summary>⏳ ¿Cómo funciona mi reserva de tiempo?</summary>
+<div class="body">
+<h3>⏳ Minutos por adelantado</h3>
+<p>Haz un ejercicio ahora y guarda los minutos para después. Desbloquean cualquier app bloqueada.</p>
+<h3>⚡ Recargar</h3>
+<p>Inicio › «Mi reserva» › Recargar: 1 min por repetición, 2 por burpee, 2 por respuesta correcta. Puedes hacerlo más difícil, nunca más fácil.</p>
+<h3>🍏 Apple Salud y caminar <span class="os">iPhone</span></h3>
+<p>El deporte guardado en Apple Salud y tus pasos también se convierten en minutos.</p>
+<h3>🔓 Usarla</h3>
+<p>En el reto de una app bloqueada: «Tomar de mi reserva», 15 min como mínimo. El depósito tiene un tope (2 h al principio) y se vacía a medianoche, ajustable.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Modos y planes</h2>
+<details id="focus" data-keys="focus estricto trampa">
+<summary>🎯 ¿Qué es el Modo Focus?</summary>
+<div class="body">
+<h3>🎯 Cero excusas</h3>
+<p>Quita las ayudas que elijas: comodines, alternativas sin cámara, conteo flexible, cambios en los bloqueos, escudos de racha, reserva. Gratis.</p>
+<h3>🕒 Cuando quieras</h3>
+<p>Siempre, a ciertas horas o hasta una fecha (3 meses como máximo).</p>
+<h3>🔐 Difícil de quitar</h3>
+<p>Mientras está activo: 20 flexiones sin ayuda o 24 h de espera para suavizarlo. «Hasta una fecha»: imposible antes de esa fecha.</p>
+</div>
+</details>
+<details id="parent" data-keys="padres hijo familia código control parental">
+<summary>👨‍👧 ¿Cómo pongo BloqOut en el móvil de mi hijo? <span class="os">iPhone</span></summary>
+<div class="body">
+<h3>👨‍👧 En el móvil de tu hijo</h3>
+<p>Ajustes › Modo Padres. Tu hijo tiene que formar parte de tu grupo En familia de Apple: confirmas con TU ID de Apple.</p>
+<h3>🔢 Un código parental</h3>
+<p>4 cifras. Protege los bloqueos, los horarios y los ajustes. Tu hijo ya no puede borrar BloqOut.</p>
+<h3>⚙️ Tú decides</h3>
+<p>Comodines y cálculos sin cámara: desactivados al principio, puedes permitirlos. Gratis.</p>
+</div>
+</details>
+<details id="pause" data-keys="pausa pensar">
+<summary>⏸️ ¿Qué es la pausa antes del reto?</summary>
+<div class="body">
+<h3>⏸️ 5 segundos para pensarlo</h3>
+<p>Al abrir una app bloqueada: «¿De verdad querías abrir…?». Muchas veces basta para cambiar de idea.</p>
+<h3>⚙️ Actívala</h3>
+<p>Ajustes › «Pausa antes del reto». Desactivada al principio.</p>
+</div>
+</details>
+<details id="plan" data-keys="precio suscripción plan gratis elite extensión pagar">
+<summary>⭐ Gratis, extensiones, Elite: ¿qué cambia?</summary>
+<div class="body">
+<h3>🆓 Gratis</h3>
+<p>Flexiones, caminar hasta 1000 pasos (iPhone), sumas, multiplicaciones y cultura general, 3 apps o sitios, 1 comodín al día, con anuncios.</p>
+<h3>🧩 Las extensiones</h3>
+<p>Coach Deportivo, Retos (todos los ejercicios, acertijos y temas de cultura general) o Idioma. Cualquiera de ellas: apps ilimitadas, sin anuncios, 2 comodines al día.</p>
+<h3>⭐ Elite</h3>
+<p>Las 3 extensiones juntas, más barato que por separado.</p>
+</div>
+</details>
+</section>
+  <footer>¿No encuentras tu respuesta? Escríbenos: <a href="mailto:contact@bloqout.com">contact@bloqout.com</a></footer>
+</main>
+<script>
+(function () {
+  var norm = function (s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+  var items = [].slice.call(document.querySelectorAll('details'));
+  var text = items.map(function (d) { return norm(d.textContent + ' ' + d.getAttribute('data-keys')); });
+  var q = document.getElementById('q'), none = document.getElementById('none');
+  q.addEventListener('input', function () {
+    var words = norm(q.value).split(/\s+/).filter(Boolean), shown = 0;
+    items.forEach(function (d, i) {
+      var hit = words.every(function (w) { return text[i].indexOf(w) >= 0; });
+      d.style.display = hit ? '' : 'none';
+      d.open = words.length > 0 && hit;
+      if (hit) shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section'), function (s) {
+      s.style.display = s.querySelector('details:not([style*="none"])') ? '' : 'none';
+    });
+    none.style.display = shown ? 'none' : 'block';
+  });
+  var d = location.hash && document.getElementById(location.hash.slice(1)); if (d && d.tagName === 'DETAILS') d.open = true;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ajuda — BloqOut</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #000; color: #d8d8d8;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Devanagari", "Noto Sans Arabic", Helvetica, Arial, sans-serif;
+      line-height: 1.6; padding: 40px 20px;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { color: #fff; font-size: 1.8rem; margin: .4em 0 .6em; }
+    h2 { color: #00ffcc; font-size: 1.15rem; margin: 1.8em 0 .5em; }
+    h3 { color: #fff; font-size: 1rem; margin: 1.1em 0 .2em; }
+    p { margin: 0; }
+    a { color: #00ffcc; word-break: break-word; }
+    .back { display: inline-block; margin-bottom: 24px; color: #888; text-decoration: none; }
+    .back:hover { color: #00ffcc; }
+    .langs { color: #888; font-size: .9rem; margin-bottom: 8px; }
+    .langs a { color: #888; margin-inline-end: 10px; }
+    .langs a.on { color: #00ffcc; font-weight: 700; }
+    input[type=search] {
+      width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid #333;
+      background: #111; color: #fff; font-size: 1rem; font-family: inherit;
+    }
+    details { background: #0d0d0d; border: 1px solid #222; border-radius: 12px; margin: 8px 0; }
+    summary { cursor: pointer; padding: 14px 16px; color: #fff; font-weight: 600; list-style-position: inside; }
+    details[open] summary { border-bottom: 1px solid #222; }
+    .body { padding: 2px 16px 16px; }
+    .os { font-size: .75rem; color: #000; background: #00ffcc; border-radius: 6px; padding: 1px 6px; font-weight: 700; vertical-align: middle; }
+    .none { color: #888; display: none; margin-top: 16px; }
+    footer { margin-top: 40px; color: #888; border-top: 1px solid #222; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="./index.html">Voltar</a>
+  <div class="langs"><a href="./help.html" hreflang="fr">Français</a> <a href="./help-en.html" hreflang="en">English</a> <a href="./help-es.html" hreflang="es">Español</a> <a href="./help-de.html" hreflang="de">Deutsch</a> <a href="./help-it.html" hreflang="it">Italiano</a> <a href="./help-ru.html" hreflang="ru">Русский</a> <a href="./help-ar.html" hreflang="ar">العربية</a> <a href="./help-hi.html" hreflang="hi">हिन्दी</a> <a class="on" href="./help-pt.html" hreflang="pt">Português</a></div>
+  <h1>❓ Ajuda</h1>
+  <input type="search" id="q" placeholder="Procura: joker, câmara, site…" aria-label="Procura: joker, câmara, site…">
+  <p class="none" id="none">Nada encontrado. Experimenta outra palavra.</p>
+<section>
+<h2>Para começar</h2>
+<details id="base" data-keys="começar início apresentação">
+<summary>👋 Damos-te as boas-vindas! O essencial em poucos cartões</summary>
+<div class="body">
+<h3>🔒 Bloqueia o que te faz perder tempo</h3>
+<p>Apps e sites, de 3 maneiras: com um desafio, já, ou a certas horas. Tudo começa em «+ Bloquear».</p>
+<h3>💪 Um desafio para reabrir</h3>
+<p>Flexões, agachamentos, cálculos, cultura geral, enigmas, línguas… Passa o desafio e a app é tua durante o tempo escolhido (15 min no início).</p>
+<h3>📏 A câmara conta por ti</h3>
+<p>Põe o telemóvel de pé: a cerca de 1 m da cabeça para as flexões, a 1,5 a 2 m para o resto. A distância exata aparece antes de cada desafio. As imagens não saem do teu telemóvel.</p>
+<h3>🃏 Sem tempo, sem câmara?</h3>
+<p>Um joker passa um desafio de uma vez. Sem câmara, terminas com cálculos.</p>
+<h3>📊 Evolui</h3>
+<p>Cada esforço dá pontos e faz crescer a tua sequência. O separador Treino tem os testes de máximo e o coach.</p>
+<h3>🎯 Para ir mais longe <span class="os">iPhone</span></h3>
+<p>Modo Focus para tirar as ajudas, Modo Pais para o telemóvel do teu filho. Dúvidas? Toca em «?» no topo de um ecrã, ou Definições › Ajuda.</p>
+<h3>🎯 Para ir mais longe <span class="os">Android</span></h3>
+<p>Modo Focus para tirar as ajudas, pausa antes do desafio… Dúvidas? Toca em «?» no topo de um ecrã, ou Definições › Ajuda.</p>
+</div>
+</details>
+<details id="why" data-keys="estudo ciência prova investigação porquê eficaz">
+<summary>🔬 Porque é que o BloqOut funciona?</summary>
+<div class="body">
+<h3>🧱 Um obstáculo antes de abrir</h3>
+<p>Acrescentar um pequeno obstáculo antes de abrir uma app (alguns segundos de espera) reduziu em 57% as vezes que era aberta, em 6 semanas.<br>Fonte: Grüning et al., PNAS, 2023</p>
+<h3>📵 Menos internet, mais atenção</h3>
+<p>Bloquear a internet móvel durante 2 semanas melhorou a atenção, o humor e o bem-estar dos participantes. A atenção deles melhorou como se tivesse rejuvenescido 10 anos.<br>Fonte: Castelo et al., PNAS Nexus, 2025</p>
+<h3>⏱️ 30 minutos chegam</h3>
+<p>Limitar as redes sociais a 30 minutos por dia durante 3 semanas reduziu a solidão e os sintomas de depressão em estudantes.<br>Fonte: Hunt et al., University of Pennsylvania, 2018</p>
+<h3>🗓️ Uma semana que muda tudo</h3>
+<p>Bastou uma semana sem redes sociais para melhorar o bem-estar e reduzir a ansiedade e os sintomas de depressão.<br>Fonte: Lambert et al., University of Bath, 2022</p>
+<h3>❤️ As flexões e o coração</h3>
+<p>Em bombeiros acompanhados durante 10 anos, quem fazia mais de 40 flexões tinha um risco de problemas cardíacos 96% menor do que quem fazia menos de 10.<br>Fonte: Yang et al., Harvard, JAMA Network Open, 2019</p>
+<h3>🏃 Mexer-se todos os dias</h3>
+<p>A OMS recomenda pelo menos 1 hora de atividade física por dia dos 5 aos 17 anos, e pelo menos 2 h 30 min por semana para os adultos.<br>Fonte: OMS, 2020</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Bloquear</h2>
+<details id="block-challenge" data-keys="bloquear criar novo bloqueio">
+<summary>💪 Como bloqueio uma app com um desafio?</summary>
+<div class="body">
+<h3>➕ Escolhe a app</h3>
+<p>«+ Bloquear» › «Com um desafio», depois escolhe a app ou o site. Grátis: 3 apps ou sites no total.</p>
+<h3>💪 Escolhe o desafio</h3>
+<p>No chão ou de pé (contados pela câmara), ou sem câmara: cálculos, cultura geral, enigmas, língua… Depois quantos, por exemplo 20 flexões.</p>
+<h3>⏱️ Ajusta os tempos</h3>
+<p>Quanto tempo podes usar a app depois do desafio (de 15 min a 24 h) e, se quiseres, um tempo limite para o passar (vazio = sem cronómetro).</p>
+<h3>🔓 Abre a app bloqueada <span class="os">iPhone</span></h3>
+<p>Aparece o ecrã de bloqueio da Apple: toca no botão, depois na notificação, e o teu desafio abre.</p>
+<h3>🔓 Abre a app bloqueada <span class="os">Android</span></h3>
+<p>O BloqOut passa à frente com o teu desafio. Passa-o e a app abre sozinha.</p>
+</div>
+</details>
+<details id="block-now" data-keys="bloquear agora estudar exame duração">
+<summary>🛑 Como bloqueio tudo já, sem desafio?</summary>
+<div class="body">
+<h3>🛑 Bloquear agora</h3>
+<p>«+ Bloquear» › «Agora, sem desafio»: escolhe as apps e a duração, de 15 min a 8 semanas.</p>
+<h3>⏳ 2 minutos para mudar de ideias</h3>
+<p>Podes cancelar durante 2 minutos. Depois fica trancado: nenhum desafio nem joker desbloqueia antes do fim.</p>
+<h3>➕ Prolongar</h3>
+<p>Voltar a lançar um bloqueio em curso só o pode prolongar, nunca encurtar.</p>
+</div>
+</details>
+<details id="schedules" data-keys="horário noite automático horas">
+<summary>🕒 Como bloqueio a certas horas?</summary>
+<div class="body">
+<h3>🕒 Um horário</h3>
+<p>«+ Bloquear» › «A certas horas»: início, fim e dias. Por exemplo das 22h às 7h, de segunda a sexta.</p>
+<h3>🤖 Sem fazer nada</h3>
+<p>As tuas apps bloqueiam e desbloqueiam sozinhas às horas escolhidas, todos os dias.</p>
+<h3>🔒 Sem batota</h3>
+<p>Enquanto decorre, não o podes desligar, mudar nem apagar. Nenhum desafio o levanta.</p>
+</div>
+</details>
+<details id="sites" data-keys="site web internet navegador safari chrome youtube porno endereço">
+<summary>🌐 Como bloqueio um site?</summary>
+<div class="body">
+<h3>🌐 O botão Sites</h3>
+<p>Num bloqueio, toca em «🌐 Sites»: marca uma categoria (redes sociais, jogos, vídeo) ou escreve um endereço como youtube.com. As categorias pedem uma extensão.</p>
+<h3>🧭 O navegador fica livre</h3>
+<p>Só o site é bloqueado, não o navegador. O desafio desbloqueia-o como uma app.</p>
+<h3>🔞 Sites pornográficos</h3>
+<p>Um interruptor bloqueia-os para sempre, sem desafio possível. Grátis.</p>
+<h3>📏 O limite da Apple <span class="os">iPhone</span></h3>
+<p>Cerca de 50 sites no total para toda a app: acima disso a Apple desligaria tudo, por isso o BloqOut trava-te antes.</p>
+<h3>🔎 Mais amplo no Android <span class="os">Android</span></h3>
+<p>Escreve «.io» para todos os sites .io, ou uma palavra como «casino» para todos os sites que a contenham. Ativa «BloqOut – sites» em Acessibilidade.</p>
+</div>
+</details>
+<details id="edit-block" data-keys="editar alterar apagar eliminar cartão">
+<summary>✏️ Como altero ou apago um bloqueio?</summary>
+<div class="body">
+<h3>✏️ Editar ou ✕</h3>
+<p>No cartão do bloqueio, no ecrã inicial: «Editar», ou ✕ para o apagar.</p>
+<h3>💪 Primeiro o desafio</h3>
+<p>Se a app está bloqueada, tens primeiro de passar o desafio dela. Senão, fazer batota seria fácil demais.</p>
+<h3>🔓 Bloqueada ou não?</h3>
+<p>O cartão diz-te se a app está 🔒 bloqueada ou 🔓 desbloqueada neste momento.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>O meu desafio</h2>
+<details id="camera" data-keys="câmara posição distância ângulo voz">
+<summary>📏 Onde ponho o telemóvel para a câmara?</summary>
+<div class="body">
+<h3>📏 Flexões: cerca de 1 m</h3>
+<p>Telemóvel de pé no chão (contra uma parede, uma garrafa…), a cerca de 1 m da cabeça. Em prancha, têm de aparecer a cabeça, os ombros e os braços.</p>
+<h3>📏 O resto: 1,5 a 2 m</h3>
+<p>Telemóvel de pé a 1,5 a 2 m, com o corpo todo na imagem. Agachamentos: cerca de 1 m se o telemóvel estiver numa cadeira. A distância exata aparece antes de cada desafio.</p>
+<h3>💪 O lado certo</h3>
+<p>De lado: afundos, cadeira na parede, fundos, abdominais, prancha, escaladores. Burpees: de frente ou de lado. De frente: o resto. Telemóvel um pouco inclinado para trás.</p>
+<h3>💡 Boa luz</h3>
+<p>Uma divisão clara, sem janela atrás de ti. Uma mensagem no ecrã diz-te o que corrigir.</p>
+<h3>🔊 Conta em voz alta</h3>
+<p>Mesmo em silêncio. Toca em 🔊 para desligar a voz. As imagens não saem do teu telemóvel.</p>
+</div>
+</details>
+<details id="sequence" data-keys="encadear vários exercícios circuito">
+<summary>🔗 Como encadeio vários exercícios?</summary>
+<div class="body">
+<h3>🔗 Junta um exercício</h3>
+<p>No formulário, por baixo da quantidade: «➕ Juntar outro exercício a seguir». De 2 a 4 exercícios, por exemplo 20 flexões e depois 20 agachamentos.</p>
+<h3>📏 Um bloco de cada vez</h3>
+<p>Entre dois exercícios, a câmara volta ao ecrã inicial: volta a pôr o telemóvel no sítio e toca em «Começar». O cronómetro continua.</p>
+<h3>🧩 Extensão Desafios</h3>
+<p>Encadear exercícios faz parte da Extensão Desafios.</p>
+</div>
+</details>
+<details id="no-camera" data-keys="sem câmara cálculos nariz alternativa">
+<summary>🙈 Não posso usar a câmara</summary>
+<div class="body">
+<h3>🧮 Terminar com cálculos</h3>
+<p>No ecrã do desafio: «Sem câmara? Termina com cálculos». Um cálculo por cada repetição que falte.</p>
+<h3>👃 Flexões com o nariz</h3>
+<p>Telemóvel deitado no chão, por baixo da cara: toca no círculo com o nariz em cada flexão. Uma vez por dia.</p>
+<h3>🚫 Nem sempre possível <span class="os">iPhone</span></h3>
+<p>O Modo Focus ou o Modo Pais podem tirar estas alternativas.</p>
+<h3>🚫 Nem sempre possível <span class="os">Android</span></h3>
+<p>O Modo Focus pode tirar estas alternativas.</p>
+</div>
+</details>
+<details id="mental" data-keys="enigmas adivinhas sequências anagramas matemática perguntas cultura geral geografia história">
+<summary>🧠 Enigmas e cálculos: como funciona?</summary>
+<div class="body">
+<h3>🧠 Desafios para a cabeça</h3>
+<p>Cálculos, cultura geral, enigmas, adivinhas, sequências, anagramas, matemática do básico ao secundário. Grátis: somas, multiplicações e cultura geral.</p>
+<h3>🔘 4 opções, depois escrever</h3>
+<p>Enigmas, adivinhas, anagramas: 4 opções no início do desafio, depois escreves a resposta. Um pequeno erro passa («Quase!»).</p>
+<h3>✅ Nada segue sozinho</h3>
+<p>Tocas numa resposta e depois em «Confirmar»; uma resposta escrita segue com «Verificar». Depois de um cálculo errado, uma dica mostra-te como fazer.</p>
+<h3>🌍 Cultura geral</h3>
+<p>8 temas, da história aos videojogos: sempre 4 opções. Depois de «Confirmar», aparece a resposta certa com uma explicação, e depois «Seguinte». O cronómetro continua. Escolher os temas: Extensão Desafios.</p>
+</div>
+</details>
+<details id="jokers" data-keys="joker saltar anúncio">
+<summary>🃏 Para que servem os jokers?</summary>
+<div class="body">
+<h3>🃏 Saltar um desafio</h3>
+<p>Um joker passa o desafio de uma vez. Não dá pontos nem conta para a sequência: é para imprevistos a sério.</p>
+<h3>📅 Quantos?</h3>
+<p>Grátis: 1 por dia, +1 a ver um anúncio (uma vez a cada 24 h). Com uma extensão: 2 por dia. Não se acumulam.</p>
+<h3>🚫 Às vezes retirados <span class="os">iPhone</span></h3>
+<p>O Modo Focus ou o Modo Pais podem retirá-los.</p>
+<h3>🚫 Às vezes retirados <span class="os">Android</span></h3>
+<p>O Modo Focus pode retirá-los.</p>
+</div>
+</details>
+<details id="daily" data-keys="desafio do dia diário bónus pontos">
+<summary>🎯 O que é o desafio do dia?</summary>
+<div class="body">
+<h3>🎯 Um desafio por dia</h3>
+<p>No início, cartão «Hoje»: um exercício diferente todos os dias, igual para todos.</p>
+<h3>🎁 Oferecido</h3>
+<p>Até um exercício pago é grátis nesse dia. Conseguido: pontos de nível extra, e a tua sequência aumenta.</p>
+<h3>🚫 Sem joker</h3>
+<p>Não há joker para o desafio do dia: faz-se a sério, uma vez por dia.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Algum problema?</h2>
+<details id="cam-problem" data-keys="câmara não conta não funciona erro flexões agachamentos">
+<summary>📷 A câmara não conta as minhas repetições</summary>
+<div class="body">
+<h3>👀 O corpo todo na imagem</h3>
+<p>Afasta-te: cabeça, mãos e pés têm de se ver. O esqueleto desenhado no ecrã mostra o que a câmara vê.</p>
+<h3>↕️ Até ao fim</h3>
+<p>Uma repetição só conta se desceres e subires a sério. Uma mensagem diz-te o que está mal.</p>
+<h3>📐 O ângulo certo</h3>
+<p>Flexões: de frente para o telemóvel. Prancha, abdominais, escaladores: de lado. A luz à tua frente, não atrás.</p>
+<h3>🧮 Continua sem contar?</h3>
+<p>Termina com cálculos: a ligação está no ecrã do desafio.</p>
+</div>
+</details>
+<details id="not-blocked" data-keys="não funciona não bloqueia permissão">
+<summary>🔓 A minha app não bloqueia</summary>
+<div class="body">
+<h3>⚙️ O acesso ao Tempo de ecrã <span class="os">iPhone</span></h3>
+<p>O BloqOut precisa dele para bloquear seja o que for. É pedido quando crias o teu primeiro bloqueio.</p>
+<h3>⚙️ As permissões <span class="os">Android</span></h3>
+<p>O BloqOut precisa de «Acesso de utilização» e «Mostrar sobre outras apps». Sem elas, nada é bloqueado.</p>
+<h3>🔓 Desbloqueada por um desafio?</h3>
+<p>Depois de um desafio, a app fica livre durante o tempo escolhido. Vê o cartão dela no ecrã inicial.</p>
+<h3>🌐 Um site? <span class="os">Android</span></h3>
+<p>É preciso o serviço «BloqOut – sites» em Definições › Acessibilidade. Se estiver desligado, os sites não são bloqueados.</p>
+<h3>📞 Nunca bloqueados <span class="os">Android</span></h3>
+<p>Telefone, chamadas de emergência, Definições e ecrã principal nunca são bloqueados, pela tua segurança.</p>
+</div>
+</details>
+<details id="cant-edit" data-keys="editar apagar trancado recusado">
+<summary>🔒 Não consigo alterar um bloqueio</summary>
+<div class="body">
+<h3>💪 A app está bloqueada</h3>
+<p>Passa primeiro o desafio dela (ou usa um joker). Depois já o podes alterar.</p>
+<h3>🕒 Um bloqueio em curso</h3>
+<p>Um horário em curso, ou «Bloquear agora» depois dos 2 minutos, não se altera antes do fim.</p>
+<h3>🎯 O Modo Focus</h3>
+<p>Com «Bloqueios trancados», nada se altera enquanto estiver ativo.</p>
+<h3>🔢 O Modo Pais <span class="os">iPhone</span></h3>
+<p>É pedido o código parental.</p>
+</div>
+</details>
+<details id="purchases" data-keys="compra subscrição pago restaurar">
+<summary>💳 Paguei mas continua bloqueado</summary>
+<div class="body">
+<h3>🔄 Restaurar compras <span class="os">iPhone</span></h3>
+<p>Definições › O meu plano › «Restaurar compras», com o mesmo ID Apple da compra.</p>
+<h3>🔄 Restaurar compras <span class="os">Android</span></h3>
+<p>Definições › O meu plano › «Restaurar compras», com a mesma conta Google da compra.</p>
+<h3>⏳ Compra pendente</h3>
+<p>Numa conta de criança, a compra espera a aprovação dos pais. Fica ativa assim que for aceite.</p>
+</div>
+</details>
+<details id="new-phone" data-keys="backup exportar restaurar novo telemóvel dados">
+<summary>📱 Vou mudar de telemóvel</summary>
+<div class="body">
+<h3>💾 Exporta os teus dados</h3>
+<p>Definições › Backup › «Exportar os meus dados», depois guarda o ficheiro (notas, email, nuvem…).</p>
+<h3>📥 Restaura-os</h3>
+<p>No telemóvel novo: Definições › Backup, cola o conteúdo e toca em «Restaurar».</p>
+<h3>ℹ️ O que volta</h3>
+<p>Estatísticas, níveis, coach e línguas. Os bloqueios só voltam se o telemóvel não tiver nenhum. Os jokers não.</p>
+<h3>📱 As apps <span class="os">iPhone</span></h3>
+<p>Volta a escolher as apps dos teus bloqueios com «Editar» (a Apple não as transfere).</p>
+</div>
+</details>
+<details id="notif" data-keys="notificação botão ecrã bloqueio">
+<summary>🔔 O botão do ecrã de bloqueio não me leva ao desafio <span class="os">iPhone</span></summary>
+<div class="body">
+<h3>🔔 São precisas notificações</h3>
+<p>O botão do ecrã de bloqueio da Apple envia-te uma notificação: toca nela e o teu desafio abre.</p>
+<h3>⚙️ Volta a ativá-las</h3>
+<p>Definições › 🔔 Notificações › «Ativar notificações». Senão, abre o BloqOut à mão: o teu desafio está à espera.</p>
+</div>
+</details>
+<details id="android-perms" data-keys="permissão acessibilidade acesso utilização">
+<summary>⚙️ Que permissões no Android? <span class="os">Android</span></summary>
+<div class="body">
+<h3>📊 Acesso de utilização</h3>
+<p>Para saber que app está aberta, e mais nada.</p>
+<h3>🪟 Mostrar sobre outras apps</h3>
+<p>Para mostrar o teu desafio à frente da app bloqueada.</p>
+<h3>🌐 BloqOut – sites</h3>
+<p>Só para os sites: lê a barra de endereços dos navegadores. Nada é guardado nem enviado.</p>
+<h3>🔔 Notificação fixa</h3>
+<p>Uma notificação do BloqOut fica visível: mostra que a proteção está ativa.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Línguas</h2>
+<details id="languages" data-keys="língua inglês espanhol vocabulário nível aula">
+<summary>🌍 Como funcionam as línguas?</summary>
+<div class="body">
+<h3>🌍 8 línguas</h3>
+<p>Inglês, espanhol, alemão, italiano, russo, árabe, hindi, português. Escolhe «Língua» como desafio: vocabulário, verbos, frases… Com a Extensão Idioma.</p>
+<h3>📶 Níveis A1 a C2</h3>
+<p>Escolhe o teu nível ou faz o teste. Com 80 % de respostas certas em 30 perguntas, sobes de nível.</p>
+<h3>📖 Mini-aula</h3>
+<p>Ativa-a para veres uma explicação antes de cada pergunta. O cronómetro para entretanto.</p>
+</div>
+</details>
+<details id="lang-test" data-keys="teste nível língua">
+<summary>🎯 Como descubro o meu nível de língua?</summary>
+<div class="body">
+<h3>🎯 Um teste de 10 perguntas</h3>
+<p>Ao escolher a língua: «Não sabes? Teste de 10 perguntas».</p>
+<h3>↕️ Adapta-se</h3>
+<p>Certo: a pergunta seguinte é mais difícil. Errado: mais fácil. O teu nível fica guardado e podes mudá-lo quando quiseres.</p>
+</div>
+</details>
+<details id="lang-review" data-keys="revisão palavras falhadas aprendidas">
+<summary>🔁 As palavras falhadas voltam?</summary>
+<div class="body">
+<h3>🔁 Sim, para as fixares</h3>
+<p>Uma palavra falhada volta 3 perguntas depois, depois no dia seguinte, 3 dias e 7 dias mais tarde.</p>
+<h3>✅ Aprendida</h3>
+<p>Certa de todas as vezes, fica aprendida. As palavras aprendidas e por rever estão em Progresso › As minhas línguas.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Treino e progresso</h2>
+<details id="max-test" data-keys="recorde máximo teste">
+<summary>🏁 O que é um teste de máximo?</summary>
+<div class="body">
+<h3>🏁 O teu recorde</h3>
+<p>Separador Treino: faz o máximo de repetições seguidas e toca em «Terminei».</p>
+<h3>📈 Para que serve</h3>
+<p>Para veres o teu progresso e o coach partir do teu nível real. Flexões grátis, os outros exercícios com a Extensão Desafios.</p>
+</div>
+</details>
+<details id="coach" data-keys="coach programa treino sessão">
+<summary>📅 Como funciona o coach?</summary>
+<div class="body">
+<h3>📅 Um programa para ti</h3>
+<p>Objetivo, nível, dias, duração (4 a 12 semanas): o coach prepara as tuas sessões. Com o Coach Desportivo.</p>
+<h3>🏁 Teste inicial</h3>
+<p>Faz antes os teus testes de máximo: o programa parte do teu nível real.</p>
+<h3>💬 Adapta-se</h3>
+<p>No fim da semana, diz se foi fácil, boa ou dura: a semana seguinte ajusta-se.</p>
+<h3>🔒 Bloquear até à sessão</h3>
+<p>Se quiseres, algumas apps ficam bloqueadas nos dias de treino até fazeres a sessão.</p>
+</div>
+</details>
+<details id="hundred" data-keys="100 cem flexões programa">
+<summary>💯 O que é o programa 100 flexões?</summary>
+<div class="body">
+<h3>💯 100 flexões seguidas</h3>
+<p>18 sessões em 6 semanas, por séries. No separador Treino, com o Coach Desportivo.</p>
+<h3>📈 Ao teu nível</h3>
+<p>O ponto de partida depende do teu teste de máximo. Só avanças se passares a sessão.</p>
+</div>
+</details>
+<details id="progress" data-keys="pontos nível título sequência série partilhar">
+<summary>⭐ Nível, títulos e sequência: como funciona?</summary>
+<div class="body">
+<h3>⭐ Pontos</h3>
+<p>Cada flexão, agachamento ou resposta certa dá pontos. Os pontos fazem subir o teu nível.</p>
+<h3>🏅 Títulos</h3>
+<p>De Recruta a Mítico. Progresso › «Ver todos os títulos». Podes partilhar o teu nível como imagem.</p>
+<h3>🔥 A tua sequência</h3>
+<p>Um desafio passado por dia faz crescer a tua sequência. Um dia sem: um escudo de sequência 🛡️ salva-a sozinho (1 a cada 7 dias, no máximo 2); senão, volta a zero. Os jokers não contam.</p>
+<h3>📊 O resumo de domingo</h3>
+<p>Todos os domingos à hora do teu lembrete (19h ao início, muda-se nas Definições), uma notificação resume a tua semana (se os lembretes estiverem ativos).</p>
+</div>
+</details>
+<details id="reserve" data-keys="reserva depósito minutos banco recarregar saúde caminhar">
+<summary>⏳ Como funciona a minha reserva de tempo?</summary>
+<div class="body">
+<h3>⏳ Minutos adiantados</h3>
+<p>Faz um exercício agora e guarda os minutos para depois. Desbloqueiam qualquer app bloqueada.</p>
+<h3>⚡ Recarregar</h3>
+<p>Início › «A minha reserva» › Recarregar: 1 min por repetição, 2 por burpee, 2 por resposta certa. Podes tornar mais difícil, nunca mais fácil.</p>
+<h3>🍏 Apple Saúde e caminhada <span class="os">iPhone</span></h3>
+<p>O desporto registado na Apple Saúde e os teus passos também se transformam em minutos.</p>
+<h3>🔓 Usar</h3>
+<p>No desafio de uma app bloqueada: «Tirar da minha reserva», 15 min no mínimo. O depósito tem um limite (2 h no início) e esvazia à meia-noite, ajustável.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Modos e planos</h2>
+<details id="focus" data-keys="focus rigoroso batota">
+<summary>🎯 O que é o Modo Focus?</summary>
+<div class="body">
+<h3>🎯 Zero desculpas</h3>
+<p>Tira as ajudas que escolheres: jokers, alternativas sem câmara, contagem leve, alterações aos bloqueios, escudos de sequência, reserva. Grátis.</p>
+<h3>🕒 Quando quiseres</h3>
+<p>Sempre, a certas horas, ou até uma data (3 meses no máximo).</p>
+<h3>🔐 Difícil de desligar</h3>
+<p>Enquanto está ativo: 20 flexões sem ajuda ou 24 h de espera para o aliviar. «Até uma data»: impossível antes da data.</p>
+</div>
+</details>
+<details id="parent" data-keys="pais filho família código controlo parental">
+<summary>👨‍👧 Como ponho o BloqOut no telemóvel do meu filho? <span class="os">iPhone</span></summary>
+<div class="body">
+<h3>👨‍👧 No telemóvel do filho</h3>
+<p>Definições › Modo Pais. O teu filho tem de estar na tua Partilha com a família da Apple: confirmas com o TEU ID Apple.</p>
+<h3>🔢 Um código parental</h3>
+<p>4 algarismos. Protege os bloqueios, os horários e as definições. O teu filho já não consegue apagar o BloqOut.</p>
+<h3>⚙️ Tu decides</h3>
+<p>Jokers e cálculos sem câmara: desligados no início, podes permiti-los. Grátis.</p>
+</div>
+</details>
+<details id="pause" data-keys="pausa pensar">
+<summary>⏸️ O que é a pausa antes do desafio?</summary>
+<div class="body">
+<h3>⏸️ 5 segundos para pensar</h3>
+<p>Quando abres uma app bloqueada: «Querias mesmo abrir…?». Muitas vezes chega para desistir.</p>
+<h3>⚙️ Ativa-a</h3>
+<p>Definições › «Pausa antes do desafio». Desligada no início.</p>
+</div>
+</details>
+<details id="plan" data-keys="preço subscrição plano grátis elite extensão pagar">
+<summary>⭐ Grátis, extensões, Elite: qual a diferença?</summary>
+<div class="body">
+<h3>🆓 Grátis</h3>
+<p>Flexões, andar até 1000 passos (iPhone), somas, multiplicações e cultura geral, 3 apps ou sites, 1 joker por dia, com anúncios.</p>
+<h3>🧩 As extensões</h3>
+<p>Coach Desportivo, Desafios (todos os exercícios, enigmas e temas de cultura geral) ou Idioma. Qualquer uma: apps ilimitadas, sem anúncios, 2 jokers por dia.</p>
+<h3>⭐ Elite</h3>
+<p>As 3 extensões juntas, mais barato do que em separado.</p>
+</div>
+</details>
+</section>
+  <footer>Não encontraste a resposta? Escreve-nos: <a href="mailto:contact@bloqout.com">contact@bloqout.com</a></footer>
+</main>
+<script>
+(function () {
+  var norm = function (s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+  var items = [].slice.call(document.querySelectorAll('details'));
+  var text = items.map(function (d) { return norm(d.textContent + ' ' + d.getAttribute('data-keys')); });
+  var q = document.getElementById('q'), none = document.getElementById('none');
+  q.addEventListener('input', function () {
+    var words = norm(q.value).split(/\s+/).filter(Boolean), shown = 0;
+    items.forEach(function (d, i) {
+      var hit = words.every(function (w) { return text[i].indexOf(w) >= 0; });
+      d.style.display = hit ? '' : 'none';
+      d.open = words.length > 0 && hit;
+      if (hit) shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section'), function (s) {
+      s.style.display = s.querySelector('details:not([style*="none"])') ? '' : 'none';
+    });
+    none.style.display = shown ? 'none' : 'block';
+  });
+  var d = location.hash && document.getElementById(location.hash.slice(1)); if (d && d.tagName === 'DETAILS') d.open = true;
+})();
+</script>
+</body>
+</html>

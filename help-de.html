@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hilfe — BloqOut</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #000; color: #d8d8d8;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Devanagari", "Noto Sans Arabic", Helvetica, Arial, sans-serif;
+      line-height: 1.6; padding: 40px 20px;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { color: #fff; font-size: 1.8rem; margin: .4em 0 .6em; }
+    h2 { color: #00ffcc; font-size: 1.15rem; margin: 1.8em 0 .5em; }
+    h3 { color: #fff; font-size: 1rem; margin: 1.1em 0 .2em; }
+    p { margin: 0; }
+    a { color: #00ffcc; word-break: break-word; }
+    .back { display: inline-block; margin-bottom: 24px; color: #888; text-decoration: none; }
+    .back:hover { color: #00ffcc; }
+    .langs { color: #888; font-size: .9rem; margin-bottom: 8px; }
+    .langs a { color: #888; margin-inline-end: 10px; }
+    .langs a.on { color: #00ffcc; font-weight: 700; }
+    input[type=search] {
+      width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid #333;
+      background: #111; color: #fff; font-size: 1rem; font-family: inherit;
+    }
+    details { background: #0d0d0d; border: 1px solid #222; border-radius: 12px; margin: 8px 0; }
+    summary { cursor: pointer; padding: 14px 16px; color: #fff; font-weight: 600; list-style-position: inside; }
+    details[open] summary { border-bottom: 1px solid #222; }
+    .body { padding: 2px 16px 16px; }
+    .os { font-size: .75rem; color: #000; background: #00ffcc; border-radius: 6px; padding: 1px 6px; font-weight: 700; vertical-align: middle; }
+    .none { color: #888; display: none; margin-top: 16px; }
+    footer { margin-top: 40px; color: #888; border-top: 1px solid #222; padding-top: 16px; }
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="./index.html">Zurück</a>
+  <div class="langs"><a href="./help.html" hreflang="fr">Français</a> <a href="./help-en.html" hreflang="en">English</a> <a href="./help-es.html" hreflang="es">Español</a> <a class="on" href="./help-de.html" hreflang="de">Deutsch</a> <a href="./help-it.html" hreflang="it">Italiano</a> <a href="./help-ru.html" hreflang="ru">Русский</a> <a href="./help-ar.html" hreflang="ar">العربية</a> <a href="./help-hi.html" hreflang="hi">हिन्दी</a> <a href="./help-pt.html" hreflang="pt">Português</a></div>
+  <h1>❓ Hilfe</h1>
+  <input type="search" id="q" placeholder="Suche: Joker, Kamera, Website…" aria-label="Suche: Joker, Kamera, Website…">
+  <p class="none" id="none">Nichts gefunden. Versuch ein anderes Wort.</p>
+<section>
+<h2>Erste Schritte</h2>
+<details id="base" data-keys="start anfang einführung">
+<summary>👋 Willkommen! Das Wichtigste in ein paar Karten</summary>
+<div class="body">
+<h3>🔒 Sperr, was dir Zeit klaut</h3>
+<p>Apps und Websites, auf 3 Arten: mit einer Challenge, sofort oder zu bestimmten Zeiten. Alles beginnt mit „+ Sperren“.</p>
+<h3>💪 Eine Challenge zum Öffnen</h3>
+<p>Liegestütze, Kniebeugen, Rechnen, Allgemeinwissen, Rätsel, Sprachen… Schaff die Challenge, und die App gehört dir für die gewählte Zeit (anfangs 15 Min.).</p>
+<h3>📏 Die Kamera zählt für dich</h3>
+<p>Stell das Handy aufrecht hin: bei Liegestützen etwa 1 m vor deinem Kopf, sonst 1,5 bis 2 m entfernt. Der genaue Abstand steht vor jeder Challenge. Die Bilder verlassen dein Handy nicht.</p>
+<h3>🃏 Keine Zeit, keine Kamera?</h3>
+<p>Ein Joker erledigt eine Challenge auf einen Schlag. Ohne Kamera machst du mit Rechenaufgaben weiter.</p>
+<h3>📊 Werd besser</h3>
+<p>Jede Anstrengung bringt Punkte und verlängert deine Serie. Im Tab Training gibt’s Max-Tests und den Coach.</p>
+<h3>🎯 Noch mehr <span class="os">iPhone</span></h3>
+<p>Focus-Modus nimmt dir die Hilfen weg, Elternmodus ist fürs Handy deines Kindes. Unsicher? Tipp oben auf „?“ oder geh zu Einstellungen › Hilfe.</p>
+<h3>🎯 Noch mehr <span class="os">Android</span></h3>
+<p>Focus-Modus nimmt dir die Hilfen weg, Pause vor der Challenge… Unsicher? Tipp oben auf „?“ oder geh zu Einstellungen › Hilfe.</p>
+</div>
+</details>
+<details id="why" data-keys="studie wissenschaft beweis forschung warum wirksam">
+<summary>🔬 Warum funktioniert BloqOut?</summary>
+<div class="body">
+<h3>🧱 Eine Hürde vor dem Öffnen</h3>
+<p>Eine kleine Hürde vor dem Öffnen einer App (ein paar Sekunden Warten) senkte innerhalb von 6 Wochen die Zahl der Öffnungen um 57 %.<br>Quelle: Grüning et al., PNAS, 2023</p>
+<h3>📵 Weniger Internet, mehr Fokus</h3>
+<p>Wer 2 Wochen lang das mobile Internet sperrte, konnte sich besser konzentrieren und fühlte sich besser. Die Aufmerksamkeit verbesserte sich so stark, als wäre sie 10 Jahre jünger geworden.<br>Quelle: Castelo et al., PNAS Nexus, 2025</p>
+<h3>⏱️ 30 Minuten reichen</h3>
+<p>Soziale Medien 3 Wochen lang auf 30 Minuten am Tag zu begrenzen, verringerte bei Studierenden Einsamkeit und depressive Symptome.<br>Quelle: Hunt et al., University of Pennsylvania, 2018</p>
+<h3>🗓️ Eine Woche macht den Unterschied</h3>
+<p>Schon eine einzige Woche ohne soziale Medien verbesserte das Wohlbefinden und verringerte Angst und depressive Symptome.<br>Quelle: Lambert et al., University of Bath, 2022</p>
+<h3>❤️ Liegestütze und dein Herz</h3>
+<p>Bei Feuerwehrleuten, die 10 Jahre lang begleitet wurden, hatten diejenigen mit mehr als 40 Liegestützen ein um 96 % geringeres Herzrisiko als die mit weniger als 10.<br>Quelle: Yang et al., Harvard, JAMA Network Open, 2019</p>
+<h3>🏃 Jeden Tag bewegen</h3>
+<p>Die WHO empfiehlt 5- bis 17-Jährigen mindestens 1 Stunde Bewegung am Tag und Erwachsenen mindestens 2,5 Stunden pro Woche.<br>Quelle: WHO, 2020</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Sperren</h2>
+<details id="block-challenge" data-keys="sperren erstellen neue sperre">
+<summary>💪 Wie sperre ich eine App mit einer Challenge?</summary>
+<div class="body">
+<h3>➕ App wählen</h3>
+<p>„+ Sperren“ › „Mit einer Challenge“, dann App oder Website wählen. Kostenlos: insgesamt 3 Apps oder Websites.</p>
+<h3>💪 Challenge wählen</h3>
+<p>Am Boden oder im Stehen (von der Kamera gezählt) oder ohne Kamera: Rechnen, Allgemeinwissen, Rätsel, Sprache… Dann wie viele, z. B. 20 Liegestütze.</p>
+<h3>⏱️ Zeiten einstellen</h3>
+<p>Wie lange du die App nach der Challenge nutzen darfst (15 Min. bis 24 Std.) und, wenn du willst, ein Zeitlimit, um sie zu schaffen (leer = ohne Zeitlimit).</p>
+<h3>🔓 Gesperrte App öffnen <span class="os">iPhone</span></h3>
+<p>Apples Sperrbildschirm erscheint: Tipp auf seinen Button, dann auf die Mitteilung, und deine Challenge öffnet sich.</p>
+<h3>🔓 Gesperrte App öffnen <span class="os">Android</span></h3>
+<p>BloqOut schiebt sich mit deiner Challenge davor. Schaffst du sie, öffnet sich die App von selbst.</p>
+</div>
+</details>
+<details id="block-now" data-keys="jetzt sperren lernen prüfung dauer">
+<summary>🛑 Wie sperre ich sofort alles, ohne Challenge?</summary>
+<div class="body">
+<h3>🛑 Jetzt sperren</h3>
+<p>„+ Sperren“ › „Jetzt, ohne Challenge“: Apps und Dauer wählen, von 15 Min. bis 8 Wochen.</p>
+<h3>⏳ 2 Minuten zum Umentscheiden</h3>
+<p>Du kannst 2 Minuten lang abbrechen. Danach ist es fest: Keine Challenge und kein Joker entsperrt vor dem Ende.</p>
+<h3>➕ Verlängern</h3>
+<p>Eine laufende Sperre neu zu starten, kann sie nur verlängern, nie verkürzen.</p>
+</div>
+</details>
+<details id="schedules" data-keys="zeitplan nacht abend automatisch uhrzeit">
+<summary>🕒 Wie sperre ich zu bestimmten Zeiten?</summary>
+<div class="body">
+<h3>🕒 Ein Zeitplan</h3>
+<p>„+ Sperren“ › „Zu bestimmten Zeiten“: Beginn, Ende und Tage. Zum Beispiel 22 bis 7 Uhr, Montag bis Freitag.</p>
+<h3>🤖 Ganz von selbst</h3>
+<p>Deine Apps sperren und entsperren sich jeden Tag selbst zu den gewählten Zeiten.</p>
+<h3>🔒 Kein Schummeln</h3>
+<p>Während er läuft, kannst du ihn weder ausschalten noch ändern oder löschen. Keine Challenge hebt ihn auf.</p>
+</div>
+</details>
+<details id="sites" data-keys="website internet browser safari chrome youtube porno adresse">
+<summary>🌐 Wie sperre ich eine Website?</summary>
+<div class="body">
+<h3>🌐 Der Websites-Button</h3>
+<p>Tipp in einer Sperre auf „🌐 Websites“: Hak eine Kategorie an (soziale Netzwerke, Spiele, Video) oder gib eine Adresse wie youtube.com ein. Kategorien brauchen eine Erweiterung.</p>
+<h3>🧭 Der Browser bleibt frei</h3>
+<p>Nur die Website wird gesperrt, nicht der Browser. Die Challenge entsperrt sie wie eine App.</p>
+<h3>🔞 Pornoseiten</h3>
+<p>Ein Schalter sperrt sie für immer, ohne mögliche Challenge. Kostenlos.</p>
+<h3>📏 Apples Grenze <span class="os">iPhone</span></h3>
+<p>Etwa 50 Websites insgesamt für die ganze App: Darüber würde Apple alles abschalten, deshalb stoppt BloqOut dich vorher.</p>
+<h3>🔎 Mehr unter Android <span class="os">Android</span></h3>
+<p>Gib „.io“ für alle .io-Seiten ein oder ein Wort wie „casino“ für alle Seiten, die es enthalten. Schalte „BloqOut – sites“ unter Bedienungshilfen ein.</p>
+</div>
+</details>
+<details id="edit-block" data-keys="bearbeiten ändern löschen karte">
+<summary>✏️ Wie ändere oder lösche ich eine Sperre?</summary>
+<div class="body">
+<h3>✏️ Bearbeiten oder ✕</h3>
+<p>Auf der Karte der Sperre, auf dem Startbildschirm: „Bearbeiten“, oder ✕ zum Löschen.</p>
+<h3>💪 Erst die Challenge</h3>
+<p>Ist die App gesperrt, musst du zuerst ihre Challenge schaffen. Sonst wäre Schummeln zu leicht.</p>
+<h3>🔓 Gesperrt oder nicht?</h3>
+<p>Die Karte zeigt, ob die App gerade 🔒 gesperrt oder 🔓 entsperrt ist.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Meine Challenge</h2>
+<details id="camera" data-keys="kamera aufstellen abstand winkel position stimme">
+<summary>📏 Wohin mit dem Handy für die Kamera?</summary>
+<div class="body">
+<h3>📏 Liegestütze: etwa 1 m</h3>
+<p>Handy aufrecht auf dem Boden (an einer Wand, einer Flasche…), etwa 1 m vor deinem Kopf. In der Planke müssen Kopf, Schultern und Arme im Bild sein.</p>
+<h3>📏 Alles andere: 1,5 bis 2 m</h3>
+<p>Handy aufrecht, 1,5 bis 2 m weg, dein ganzer Körper im Bild. Kniebeugen: etwa 1 m, wenn das Handy auf einem Stuhl steht. Der genaue Abstand steht vor jeder Challenge.</p>
+<h3>💪 Die richtige Seite</h3>
+<p>Von der Seite: Ausfallschritte, Wandsitzen, Dips, Sit-ups, Unterarmstütz, Bergsteiger. Burpees: von vorn oder seitlich. Von vorn: der Rest. Handy leicht nach hinten geneigt.</p>
+<h3>💡 Gutes Licht</h3>
+<p>Ein heller Raum, kein Fenster hinter dir. Eine Meldung auf dem Bildschirm sagt dir, was du korrigieren musst.</p>
+<h3>🔊 Es zählt laut mit</h3>
+<p>Auch im Lautlos-Modus. Tipp auf 🔊, um die Stimme auszuschalten. Die Bilder verlassen dein Handy nicht.</p>
+</div>
+</details>
+<details id="sequence" data-keys="kombination mehrere übungen zirkel">
+<summary>🔗 Wie verbinde ich mehrere Übungen?</summary>
+<div class="body">
+<h3>🔗 Übung hinzufügen</h3>
+<p>Im Formular, unter der Anzahl: „➕ Weitere Übung anhängen“. 2 bis 4 Übungen, z. B. 20 Liegestütze, dann 20 Kniebeugen.</p>
+<h3>📏 Ein Block nach dem anderen</h3>
+<p>Zwischen zwei Übungen kehrt die Kamera zu ihrem Startbildschirm zurück: Handy neu aufstellen und auf „Los“ tippen. Die Zeit läuft weiter.</p>
+<h3>🧩 Challenge-Erweiterung</h3>
+<p>Übungen verbinden gehört zur Challenge-Erweiterung.</p>
+</div>
+</details>
+<details id="no-camera" data-keys="ohne kamera rechnen nase ersatz">
+<summary>🙈 Ich kann die Kamera nicht benutzen</summary>
+<div class="body">
+<h3>🧮 Mit Rechenaufgaben beenden</h3>
+<p>Auf dem Challenge-Bildschirm: „Keine Kamera? Mit Rechenaufgaben beenden“. Eine Aufgabe pro fehlender Wiederholung.</p>
+<h3>👃 Liegestütze mit der Nase</h3>
+<p>Handy flach auf den Boden unter dein Gesicht: Berühr bei jedem Liegestütz den Kreis mit der Nase. Einmal pro Tag.</p>
+<h3>🚫 Nicht immer möglich <span class="os">iPhone</span></h3>
+<p>Der Focus-Modus oder der Elternmodus kann diese Ersatzlösungen abschalten.</p>
+<h3>🚫 Nicht immer möglich <span class="os">Android</span></h3>
+<p>Der Focus-Modus kann diese Ersatzlösungen abschalten.</p>
+</div>
+</details>
+<details id="mental" data-keys="rätsel scherzfragen zahlenfolgen anagramme mathe fragen allgemeinwissen quiz geografie geschichte">
+<summary>🧠 Rätsel und Rechnen: Wie funktioniert das?</summary>
+<div class="body">
+<h3>🧠 Challenges für den Kopf</h3>
+<p>Rechnen, Allgemeinwissen, Rätsel, Scherzfragen, Zahlenfolgen, Anagramme, Schulmathe bis zum Abi. Kostenlos: Addition, Multiplikation und Allgemeinwissen.</p>
+<h3>🔘 4 Antworten, dann tippen</h3>
+<p>Rätsel, Scherzfragen, Anagramme: am Anfang der Challenge 4 Antworten zur Wahl, danach tippst du die Lösung. Ein kleiner Tippfehler geht durch („Fast!“).</p>
+<h3>✅ Nichts geht von allein</h3>
+<p>Tippe eine Antwort an, dann „Bestätigen“; eine getippte Antwort schickst du mit „Prüfen“ ab. Nach einem Rechenfehler zeigt dir ein Trick, wie es geht.</p>
+<h3>🌍 Allgemeinwissen</h3>
+<p>8 Themen, von Geschichte bis Videospiele: immer 4 Antworten. Nach „Bestätigen“ erscheint die richtige Antwort mit einer Erklärung, dann „Weiter“. Die Uhr läuft weiter. Themen auswählen: Challenge-Erweiterung.</p>
+</div>
+</details>
+<details id="jokers" data-keys="joker überspringen werbung">
+<summary>🃏 Wofür sind Joker da?</summary>
+<div class="body">
+<h3>🃏 Eine Challenge überspringen</h3>
+<p>Ein Joker erledigt die Challenge auf einen Schlag. Keine Punkte, keine Serie: für echte Notfälle.</p>
+<h3>📅 Wie viele?</h3>
+<p>Kostenlos: 1 pro Tag, +1 für ein Werbevideo (einmal alle 24 Std.). Mit einer Erweiterung: 2 pro Tag. Sie sammeln sich nicht an.</p>
+<h3>🚫 Manchmal weg <span class="os">iPhone</span></h3>
+<p>Der Focus-Modus oder der Elternmodus kann sie abschalten.</p>
+<h3>🚫 Manchmal weg <span class="os">Android</span></h3>
+<p>Der Focus-Modus kann sie abschalten.</p>
+</div>
+</details>
+<details id="daily" data-keys="Tageschallenge Tages-Challenge täglich Bonus Punkte">
+<summary>🎯 Was ist die Tages-Challenge?</summary>
+<div class="body">
+<h3>🎯 Eine Challenge pro Tag</h3>
+<p>Auf dem Startbildschirm, Karte „Heute“: jeden Tag eine andere Übung, für alle dieselbe.</p>
+<h3>🎁 Geschenkt</h3>
+<p>Auch eine kostenpflichtige Übung ist an dem Tag gratis. Geschafft: Bonus-Levelpunkte, und deine Serie wächst.</p>
+<h3>🚫 Ohne Joker</h3>
+<p>Kein Joker für die Tages-Challenge: Sie wird wirklich gemacht, einmal am Tag.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Ein Problem?</h2>
+<details id="cam-problem" data-keys="kamera zählt nicht funktioniert nicht fehler liegestütze kniebeugen">
+<summary>📷 Die Kamera zählt meine Wiederholungen nicht</summary>
+<div class="body">
+<h3>👀 Ganzer Körper im Bild</h3>
+<p>Geh weiter weg: Kopf, Hände und Füße müssen zu sehen sein. Das Skelett auf dem Bildschirm zeigt, was die Kamera sieht.</p>
+<h3>↕️ Ganz runter, ganz hoch</h3>
+<p>Eine Wiederholung zählt nur, wenn du wirklich runter- und wieder hochgehst. Eine Meldung sagt dir, was nicht passt.</p>
+<h3>📐 Der richtige Winkel</h3>
+<p>Liegestütze: vor dem Handy. Unterarmstütz, Sit-ups, Bergsteiger: von der Seite. Licht von vorne, nicht von hinten.</p>
+<h3>🧮 Immer noch nichts?</h3>
+<p>Mach mit Rechenaufgaben weiter: Der Link ist auf dem Challenge-Bildschirm.</p>
+</div>
+</details>
+<details id="not-blocked" data-keys="funktioniert nicht sperrt nicht berechtigung">
+<summary>🔓 Meine App wird nicht gesperrt</summary>
+<div class="body">
+<h3>⚙️ Bildschirmzeit-Zugriff <span class="os">iPhone</span></h3>
+<p>BloqOut braucht ihn, um überhaupt etwas zu sperren. Er wird abgefragt, wenn du deine erste Sperre erstellst.</p>
+<h3>⚙️ Die Berechtigungen <span class="os">Android</span></h3>
+<p>BloqOut braucht „Zugriff auf Nutzungsdaten“ und „Über anderen Apps einblenden“. Ohne sie wird nichts gesperrt.</p>
+<h3>🔓 Durch eine Challenge entsperrt?</h3>
+<p>Nach einer Challenge bleibt die App für die gewählte Zeit frei. Sieh dir ihre Karte auf dem Startbildschirm an.</p>
+<h3>🌐 Eine Website? <span class="os">Android</span></h3>
+<p>Du brauchst den Dienst „BloqOut – sites“ unter Einstellungen › Bedienungshilfen. Ist er aus, werden Websites nicht gesperrt.</p>
+<h3>📞 Nie gesperrt <span class="os">Android</span></h3>
+<p>Telefon, Notrufe, Einstellungen und Startbildschirm werden zu deiner Sicherheit nie gesperrt.</p>
+</div>
+</details>
+<details id="cant-edit" data-keys="bearbeiten löschen gesperrt abgelehnt">
+<summary>🔒 Ich kann eine Sperre nicht ändern</summary>
+<div class="body">
+<h3>💪 Die App ist gesperrt</h3>
+<p>Schaff zuerst ihre Challenge (oder nimm einen Joker). Danach kannst du sie ändern.</p>
+<h3>🕒 Eine laufende Sperre</h3>
+<p>Ein laufender Zeitplan oder „Jetzt sperren“ nach seinen 2 Minuten lässt sich vor dem Ende nicht ändern.</p>
+<h3>🎯 Der Focus-Modus</h3>
+<p>Mit „Sperren fixiert“ lässt sich nichts ändern, solange er aktiv ist.</p>
+<h3>🔢 Der Elternmodus <span class="os">iPhone</span></h3>
+<p>Der Elterncode wird abgefragt.</p>
+</div>
+</details>
+<details id="purchases" data-keys="kauf abo bezahlt wiederherstellen">
+<summary>💳 Ich habe bezahlt, aber es ist noch gesperrt</summary>
+<div class="body">
+<h3>🔄 Käufe wiederherstellen <span class="os">iPhone</span></h3>
+<p>Einstellungen › Mein Plan › „Käufe wiederherstellen“, mit derselben Apple-ID wie beim Kauf.</p>
+<h3>🔄 Käufe wiederherstellen <span class="os">Android</span></h3>
+<p>Einstellungen › Mein Plan › „Käufe wiederherstellen“, mit demselben Google-Konto wie beim Kauf.</p>
+<h3>⏳ Kauf ausstehend</h3>
+<p>Bei einem Kinderkonto wartet der Kauf auf die Zustimmung der Eltern. Er wird aktiv, sobald er angenommen ist.</p>
+</div>
+</details>
+<details id="new-phone" data-keys="sicherung exportieren wiederherstellen neues handy daten">
+<summary>📱 Ich bekomme ein neues Handy</summary>
+<div class="body">
+<h3>💾 Daten exportieren</h3>
+<p>Einstellungen › Sicherung › „Daten exportieren“, dann die Datei aufheben (Notizen, Mail, Cloud…).</p>
+<h3>📥 Wiederherstellen</h3>
+<p>Auf dem neuen Handy: Einstellungen › Sicherung, Inhalt einfügen und auf „Wiederherstellen“ tippen.</p>
+<h3>ℹ️ Was zurückkommt</h3>
+<p>Statistiken, Level, Coach und Sprachen. Sperren kommen nur zurück, wenn das Handy keine hat. Joker nicht.</p>
+<h3>📱 Die Apps <span class="os">iPhone</span></h3>
+<p>Wähl die Apps deiner Sperren mit „Bearbeiten“ neu aus (Apple überträgt sie nicht).</p>
+</div>
+</details>
+<details id="notif" data-keys="mitteilung button sperrbildschirm">
+<summary>🔔 Der Button auf dem Sperrbildschirm bringt mich nicht zur Challenge <span class="os">iPhone</span></summary>
+<div class="body">
+<h3>🔔 Mitteilungen nötig</h3>
+<p>Der Button auf Apples Sperrbildschirm schickt dir eine Mitteilung: Tipp darauf, und deine Challenge öffnet sich.</p>
+<h3>⚙️ Wieder einschalten</h3>
+<p>Einstellungen › 🔔 Mitteilungen › „Mitteilungen aktivieren“. Sonst öffne BloqOut selbst: Deine Challenge wartet.</p>
+</div>
+</details>
+<details id="android-perms" data-keys="berechtigung bedienungshilfen nutzungsdaten">
+<summary>⚙️ Welche Berechtigungen unter Android? <span class="os">Android</span></summary>
+<div class="body">
+<h3>📊 Zugriff auf Nutzungsdaten</h3>
+<p>Um zu wissen, welche App offen ist, sonst nichts.</p>
+<h3>🪟 Über anderen Apps einblenden</h3>
+<p>Um deine Challenge vor der gesperrten App zu zeigen.</p>
+<h3>🌐 BloqOut – sites</h3>
+<p>Nur für Websites: liest die Adresszeile der Browser. Nichts wird gespeichert oder gesendet.</p>
+<h3>🔔 Dauerhafte Mitteilung</h3>
+<p>Eine BloqOut-Mitteilung bleibt sichtbar: Sie zeigt, dass der Schutz läuft.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Sprachen</h2>
+<details id="languages" data-keys="sprache englisch spanisch vokabeln niveau lektion">
+<summary>🌍 Wie funktionieren die Sprachen?</summary>
+<div class="body">
+<h3>🌍 8 Sprachen</h3>
+<p>Englisch, Spanisch, Deutsch, Italienisch, Russisch, Arabisch, Hindi, Portugiesisch. Wähl „Sprache“ als Challenge: Vokabeln, Verben, Sätze… Mit der Sprach-Erweiterung.</p>
+<h3>📶 Niveaus A1 bis C2</h3>
+<p>Wähl dein Niveau oder mach den Test. Mit 80 % richtigen Antworten bei 30 Fragen steigst du auf.</p>
+<h3>📖 Mini-Lektion</h3>
+<p>Schalt sie ein, um vor jeder Frage eine Erklärung zu sehen. Die Zeit hält so lange an.</p>
+</div>
+</details>
+<details id="lang-test" data-keys="test niveau sprache einstufung">
+<summary>🎯 Wie finde ich mein Sprachniveau?</summary>
+<div class="body">
+<h3>🎯 Ein Test mit 10 Fragen</h3>
+<p>Bei der Sprachwahl: „Unsicher? Test mit 10 Fragen“.</p>
+<h3>↕️ Er passt sich an</h3>
+<p>Richtig: Die nächste Frage wird schwerer. Falsch: leichter. Dein Niveau wird gespeichert, du kannst es jederzeit ändern.</p>
+</div>
+</details>
+<details id="lang-review" data-keys="wiederholung falsche wörter gelernt">
+<summary>🔁 Kommen falsche Wörter wieder?</summary>
+<div class="body">
+<h3>🔁 Ja, damit du sie behältst</h3>
+<p>Ein falsches Wort kommt 3 Fragen später wieder, dann am nächsten Tag, nach 3 und nach 7 Tagen.</p>
+<h3>✅ Gelernt</h3>
+<p>Hast du es jedes Mal richtig, gilt es als gelernt. Deine gelernten und zu wiederholenden Wörter stehen unter Fortschritt › Meine Sprachen.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Training &amp; Fortschritt</h2>
+<details id="max-test" data-keys="rekord max test">
+<summary>🏁 Was ist ein Max-Test?</summary>
+<div class="body">
+<h3>🏁 Dein Rekord</h3>
+<p>Tab Training: so viele Wiederholungen am Stück wie möglich, dann auf „Fertig“ tippen.</p>
+<h3>📈 Wofür?</h3>
+<p>Um deinen Fortschritt zu sehen und den Coach bei deinem echten Niveau starten zu lassen. Liegestütze kostenlos, andere Übungen mit der Challenge-Erweiterung.</p>
+</div>
+</details>
+<details id="coach" data-keys="coach programm training einheit">
+<summary>📅 Wie funktioniert der Coach?</summary>
+<div class="body">
+<h3>📅 Ein Plan für dich</h3>
+<p>Ziel, Niveau, Tage, Dauer (4 bis 12 Wochen): Der Coach bereitet deine Einheiten vor. Mit dem Sport-Coach.</p>
+<h3>🏁 Starttest</h3>
+<p>Mach vorher deine Max-Tests: Der Plan startet bei deinem echten Niveau.</p>
+<h3>💬 Er passt sich an</h3>
+<p>Sag am Wochenende, ob es leicht, gut oder hart war: Die nächste Woche passt sich an.</p>
+<h3>🔒 Bis zur Einheit sperren</h3>
+<p>Auf Wunsch bleiben einige Apps an Trainingstagen gesperrt, bis deine Einheit erledigt ist.</p>
+</div>
+</details>
+<details id="hundred" data-keys="100 hundert liegestütze programm">
+<summary>💯 Was ist das 100-Liegestütze-Programm?</summary>
+<div class="body">
+<h3>💯 100 Liegestütze am Stück</h3>
+<p>18 Einheiten in 6 Wochen, in Sätzen. Im Tab Training, mit dem Sport-Coach.</p>
+<h3>📈 Auf deinem Niveau</h3>
+<p>Wo du startest, hängt von deinem Max-Test ab. Du kommst nur weiter, wenn du die Einheit schaffst.</p>
+</div>
+</details>
+<details id="progress" data-keys="punkte level titel serie streak teilen">
+<summary>⭐ Level, Titel und Serie: Wie funktioniert das?</summary>
+<div class="body">
+<h3>⭐ Punkte</h3>
+<p>Jeder Liegestütz, jede Kniebeuge, jede richtige Antwort bringt Punkte. Punkte erhöhen dein Level.</p>
+<h3>🏅 Titel</h3>
+<p>Von Rookie bis Mythisch. Fortschritt › „Alle Titel ansehen“. Du kannst dein Level als Bild teilen.</p>
+<h3>🔥 Deine Serie</h3>
+<p>Eine geschaffte Challenge pro Tag verlängert deine Serie. Ein Tag ohne: Ein Serienschild 🛡️ rettet sie von selbst (1 alle 7 Tage, höchstens 2), sonst steht sie wieder auf null. Joker zählen nicht.</p>
+<h3>📊 Sonntags-Bilanz</h3>
+<p>Jeden Sonntag zu deiner Erinnerungszeit (anfangs 19 Uhr, in den Einstellungen änderbar) fasst eine Mitteilung deine Woche zusammen (wenn Erinnerungen an sind).</p>
+</div>
+</details>
+<details id="reserve" data-keys="Reserve Tank Minuten Bank aufladen Health Gehen">
+<summary>⏳ Wie funktioniert meine Zeitreserve?</summary>
+<div class="body">
+<h3>⏳ Minuten auf Vorrat</h3>
+<p>Mach jetzt eine Übung und heb dir die Minuten für später auf. Sie entsperren jede gesperrte App.</p>
+<h3>⚡ Aufladen</h3>
+<p>Start › „Meine Reserve“ › Aufladen: 1 Min. pro Wiederholung, 2 pro Burpee, 2 pro richtiger Antwort. Du kannst es schwerer machen, nie leichter.</p>
+<h3>🍏 Apple Health und Gehen <span class="os">iPhone</span></h3>
+<p>Dein in Apple Health gespeicherter Sport und deine Schritte werden auch zu Minuten.</p>
+<h3>🔓 Nutzen</h3>
+<p>In der Challenge einer gesperrten App: „Aus meiner Reserve nehmen“, mindestens 15 Min. Der Tank hat eine Grenze (anfangs 2 Std.) und leert sich um Mitternacht, einstellbar.</p>
+</div>
+</details>
+</section>
+<section>
+<h2>Modi &amp; Pläne</h2>
+<details id="focus" data-keys="focus streng schummeln">
+<summary>🎯 Was ist der Focus-Modus?</summary>
+<div class="body">
+<h3>🎯 Keine Ausreden</h3>
+<p>Er nimmt dir die Hilfen weg, die du wählst: Joker, Ersatz ohne Kamera, lockeres Zählen, Ändern der Sperren, Serienschilde, Reserve. Kostenlos.</p>
+<h3>🕒 Wann du willst</h3>
+<p>Immer, zu bestimmten Zeiten oder bis zu einem Datum (höchstens 3 Monate).</p>
+<h3>🔐 Schwer abzuschalten</h3>
+<p>Solange er aktiv ist: 20 Liegestütze ohne Hilfe oder 24 Std. warten, um ihn zu lockern. „Bis zu einem Datum“: vor dem Datum unmöglich.</p>
+</div>
+</details>
+<details id="parent" data-keys="eltern kind familie code kindersicherung">
+<summary>👨‍👧 Wie richte ich BloqOut auf dem Handy meines Kindes ein? <span class="os">iPhone</span></summary>
+<div class="body">
+<h3>👨‍👧 Auf dem Handy des Kindes</h3>
+<p>Einstellungen › Elternmodus. Dein Kind muss in deiner Apple-Familienfreigabe sein: Du bestätigst mit DEINER Apple-ID.</p>
+<h3>🔢 Ein Elterncode</h3>
+<p>4 Ziffern. Er schützt Sperren, Zeitpläne und Einstellungen. Dein Kind kann BloqOut nicht mehr löschen.</p>
+<h3>⚙️ Du entscheidest</h3>
+<p>Joker und Rechnen ohne Kamera: anfangs aus, du kannst sie erlauben. Kostenlos.</p>
+</div>
+</details>
+<details id="pause" data-keys="pause nachdenken">
+<summary>⏸️ Was ist die Pause vor der Challenge?</summary>
+<div class="body">
+<h3>⏸️ 5 Sekunden zum Nachdenken</h3>
+<p>Wenn du eine gesperrte App öffnest: „Wolltest du … wirklich öffnen?“. Oft reicht das schon, um es zu lassen.</p>
+<h3>⚙️ Einschalten</h3>
+<p>Einstellungen › „Pause vor der Challenge“. Anfangs aus.</p>
+</div>
+</details>
+<details id="plan" data-keys="preis abo plan kostenlos elite erweiterung bezahlen">
+<summary>⭐ Kostenlos, Erweiterungen, Elite: Was ist der Unterschied?</summary>
+<div class="body">
+<h3>🆓 Kostenlos</h3>
+<p>Liegestütze, bis zu 1.000 Schritte (iPhone), Addition, Multiplikation und Allgemeinwissen, 3 Apps oder Websites, 1 Joker pro Tag, mit Werbung.</p>
+<h3>🧩 Die Erweiterungen</h3>
+<p>Sport-Coach, Challenges (alle Übungen, Rätsel und Allgemeinwissen-Themen) oder Sprache. Egal welche: unbegrenzt Apps, keine Werbung, 2 Joker pro Tag.</p>
+<h3>⭐ Elite</h3>
+<p>Alle 3 Erweiterungen zusammen, günstiger als einzeln.</p>
+</div>
+</details>
+</section>
+  <footer>Keine Antwort gefunden? Schreib uns: <a href="mailto:contact@bloqout.com">contact@bloqout.com</a></footer>
+</main>
+<script>
+(function () {
+  var norm = function (s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+  var items = [].slice.call(document.querySelectorAll('details'));
+  var text = items.map(function (d) { return norm(d.textContent + ' ' + d.getAttribute('data-keys')); });
+  var q = document.getElementById('q'), none = document.getElementById('none');
+  q.addEventListener('input', function () {
+    var words = norm(q.value).split(/\s+/).filter(Boolean), shown = 0;
+    items.forEach(function (d, i) {
+      var hit = words.every(function (w) { return text[i].indexOf(w) >= 0; });
+      d.style.display = hit ? '' : 'none';
+      d.open = words.length > 0 && hit;
+      if (hit) shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section'), function (s) {
+      s.style.display = s.querySelector('details:not([style*="none"])') ? '' : 'none';
+    });
+    none.style.display = shown ? 'none' : 'block';
+  });
+  var d = location.hash && document.getElementById(location.hash.slice(1)); if (d && d.tagName === 'DETAILS') d.open = true;
+})();
+</script>
+</body>
+</html>
