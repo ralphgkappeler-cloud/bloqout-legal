@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BloqOut: gánate tu tiempo de pantalla · App gratis</title>
+<meta name="description" content="BloqOut es una app gratis que bloquea las apps en las que pierdes horas. Para abrir una, primero superas un reto: flexiones contadas por la cámara, un reto de ingenio o un idioma nuevo.">
+<meta property="og:title" content="BloqOut: gánate tu tiempo de pantalla · App gratis">
+<meta property="og:description" content="BloqOut es una app gratis que bloquea las apps en las que pierdes horas. Para abrir una, primero superas un reto: flexiones contadas por la cámara, un reto de ingenio o un idioma nuevo.">
+<meta property="og:image" content="https://bloqout.com/img/bloq.png">
+<link rel="icon" href="img/favicon.png">
+<link rel="alternate" hreflang="en" href="https://bloqout.com/"><link rel="alternate" hreflang="fr" href="https://bloqout.com/index-fr.html"><link rel="alternate" hreflang="es" href="https://bloqout.com/index-es.html"><link rel="alternate" hreflang="de" href="https://bloqout.com/index-de.html"><link rel="alternate" hreflang="it" href="https://bloqout.com/index-it.html"><link rel="alternate" hreflang="pt" href="https://bloqout.com/index-pt.html"><link rel="alternate" hreflang="ru" href="https://bloqout.com/index-ru.html"><link rel="alternate" hreflang="ar" href="https://bloqout.com/index-ar.html"><link rel="alternate" hreflang="hi" href="https://bloqout.com/index-hi.html">
+
+<style>:root { --v: #b026ff; --v2: #cf8dff; --bg: #0a0710; --bg2: #120e19; --line: #241c31; --txt: #f1eef6; --soft: #a39cb0; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--txt); font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; overflow-x: hidden; position: relative; }
+a { color: inherit; text-decoration: none; }
+.wrap { max-width: 1140px; margin: 0 auto; padding: 0 28px; position: relative; }
+/* Halo violet de l'icône (maquette A) */
+.halo { position: absolute; inset: -260px 0 auto 0; height: 1200px; background: radial-gradient(circle at 70% 40%, rgba(176,38,255,0.42), rgba(110,20,170,0.16) 30%, transparent 60%); pointer-events: none; }
+nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 22px; }
+.logo img { width: 38px; height: 38px; border-radius: 10px; }
+.logo .name span { color: var(--v); text-shadow: 0 0 16px var(--v); }
+.menu { display: flex; gap: 28px; color: var(--soft); font-weight: 600; font-size: 15px; }
+.menu a:hover { color: #fff; }
+.right { display: flex; align-items: center; gap: 12px; }
+select { background: var(--bg2); color: var(--txt); border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; font: inherit; font-size: 14px; cursor: pointer; }
+.btn { display: inline-block; padding: 13px 22px; border-radius: 12px; font-weight: 800; background: var(--v); color: #fff; box-shadow: 0 0 22px rgba(176,38,255,0.55); }
+.btn.line { background: transparent; border: 1px solid var(--line); color: var(--txt); box-shadow: none; }
+.hero > *, .row > * { min-width: 0; }
+.hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; padding: 70px 0 90px; }
+.kicker { color: var(--v2); font-weight: 800; letter-spacing: 1.5px; font-size: 13px; text-transform: uppercase; }
+h1 { font-size: clamp(40px, 5.6vw, 68px); line-height: 1.06; margin: 14px 0 20px; font-weight: 900; letter-spacing: -1.5px; }
+/* Titre néon (maquette A) */
+h1 .neon { color: #fff; text-shadow: 0 0 6px #fff, 0 0 18px var(--v), 0 0 42px var(--v), 0 0 80px var(--v); }
+.lead { font-size: 19px; color: var(--soft); max-width: 540px; margin: 0 0 30px; }
+.cta { display: flex; gap: 12px; flex-wrap: wrap; }
+.cta .btn { cursor: default; }
+.proof { margin-top: 26px; color: var(--soft); font-size: 14px; display: flex; gap: 22px; flex-wrap: wrap; }
+.proof b { color: #fff; }
+/* Téléphone (écran de défi) + Bloq qui flotte devant (maquette A) */
+.stage { position: relative; justify-self: center; }
+.phone { width: 300px; height: 610px; border-radius: 46px; padding: 12px; background: #1b1524; border: 1px solid #2d2440; box-shadow: 0 40px 120px rgba(176,38,255,0.35); position: relative; }
+.screen { width: 100%; height: 100%; border-radius: 36px; overflow: hidden; background: radial-gradient(circle at 50% 20%, #3a1060, #12061e 60%); padding: 46px 18px 18px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.notch { position: absolute; top: 22px; left: 50%; transform: translateX(-50%); width: 90px; height: 24px; border-radius: 14px; background: #000; }
+.lock { font-size: 13px; color: #d9c6f0; font-weight: 700; background: rgba(255,255,255,0.08); padding: 6px 12px; border-radius: 999px; }
+.ring { margin: 30px 0 14px; width: 170px; height: 170px; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(var(--v) 0 70%, rgba(255,255,255,0.1) 70% 100%); box-shadow: 0 0 40px rgba(176,38,255,0.6); }
+.ring div { width: 140px; height: 140px; border-radius: 50%; background: #16081f; display: grid; place-items: center; }
+.ring b { font-size: 48px; line-height: 1; }
+.ring small { display: block; color: var(--soft); font-size: 13px; padding: 0 10px; }
+.scr-t { font-size: 20px; font-weight: 900; margin: 4px 0; }
+.scr-s { font-size: 14px; color: #cbbbe0; }
+.scr-btn { margin-top: auto; width: 100%; padding: 13px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.2); color: #cbbbe0; font-size: 14px; font-weight: 700; }
+.bloq { position: absolute; width: 210px; bottom: -40px; inset-inline-start: -130px; filter: drop-shadow(0 0 34px rgba(176,38,255,0.65)); animation: float 4s ease-in-out infinite; }
+@keyframes float { 50% { transform: translateY(-12px); } }
+section { padding: 90px 0; border-top: 1px solid var(--line); }
+h2 { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; margin: 0 0 14px; letter-spacing: -1px; font-weight: 900; }
+.sub { color: var(--soft); font-size: 18px; max-width: 580px; margin: 0 0 40px; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+.step { padding: 32px; background: var(--bg2); border-inline-end: 1px solid var(--line); }
+.step:last-child { border-inline-end: 0; }
+.step .n { color: var(--v); font-weight: 900; font-size: 14px; letter-spacing: 2px; }
+.step h3 { margin: 10px 0 6px; font-size: 22px; }
+.step p { margin: 0; color: var(--soft); }
+/* Bandeau néon (maquette A) */
+.band { text-align: center; border-top: 1px solid var(--line); background: linear-gradient(90deg, transparent, rgba(176,38,255,0.16), transparent); padding: 46px 20px; }
+.band p { font-size: clamp(24px, 3.4vw, 42px); font-weight: 900; margin: 0; letter-spacing: -1px; }
+.band em { font-style: normal; color: var(--v); text-shadow: 0 0 20px var(--v); }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 70px; }
+.row:last-child { margin-bottom: 0; }
+.row.rev .txt { order: 2; }
+.tile { border-radius: 24px; background: var(--bg2); border: 1px solid var(--line); aspect-ratio: 4 / 3; display: grid; place-items: center; font-size: 96px; position: relative; overflow: hidden; }
+.tile::after { content: ""; position: absolute; inset: auto -20% -60% -20%; height: 80%; background: radial-gradient(circle, rgba(176,38,255,0.45), transparent 60%); }
+.list { list-style: none; padding: 0; margin: 18px 0 0; }
+.list li { padding: 8px 0; padding-inline-start: 28px; position: relative; color: #d8d2e2; }
+.list li::before { content: "✓"; position: absolute; inset-inline-start: 0; color: var(--v); font-weight: 900; }
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.x { padding: 24px; border-radius: 18px; background: var(--bg2); border: 1px solid var(--line); }
+.x b { display: block; margin: 8px 0 4px; font-size: 18px; }
+.x span { display: block; color: var(--soft); font-size: 15px; }
+.cta-box { text-align: center; border-radius: 28px; padding: 50px 30px 60px; background: radial-gradient(circle at 50% 0%, rgba(176,38,255,0.45), #1a0b2a 55%, #120a1c); border: 1px solid #3a2357; }
+.cta-box img { width: 170px; filter: drop-shadow(0 0 30px rgba(176,38,255,0.6)); animation: float 4s ease-in-out infinite; }
+.cta-box .sub { margin: 0 auto 28px; }
+footer { padding: 34px 0 50px; color: #6f6680; font-size: 14px; border-top: 1px solid var(--line); }
+footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+footer a { margin-inline-end: 18px; color: #9b92ab; }
+footer a:hover { color: #fff; }
+/* Bloc « Gratuit, pour de vrai » (Ralph, 16 déc. : le mode gratuit mis en avant) */
+.free-box { border: 2px solid var(--v); border-radius: 28px; padding: 44px 40px; margin-bottom: 60px; background: radial-gradient(circle at 15% 0%, rgba(176,38,255,0.30), rgba(18,14,25,0.95) 55%); box-shadow: 0 0 50px rgba(176,38,255,0.30); }
+h2.big { font-size: clamp(38px, 5vw, 60px); text-shadow: 0 0 6px #fff, 0 0 22px var(--v), 0 0 50px var(--v); }
+.checks { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 24px; }
+.checks li { padding-inline-start: 30px; position: relative; font-weight: 600; }
+.checks li::before { content: "✓"; position: absolute; inset-inline-start: 0; width: 22px; height: 22px; border-radius: 50%; background: var(--v); color: #fff; font-size: 13px; font-weight: 900; display: grid; place-items: center; top: 2px; }
+.note { color: var(--soft); font-size: 15px; margin: 22px 0 0; }
+.h3 { font-size: 26px; margin: 0 0 8px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.grid5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.x .ic { font-size: 30px; }
+.proof span { color: #e4dcef; font-weight: 600; }
+.bloq-tile img { width: 62%; position: relative; z-index: 1; filter: drop-shadow(0 0 30px rgba(176,38,255,0.6)); animation: float 4s ease-in-out infinite; }
+.band p { font-size: clamp(18px, 2.2vw, 26px); letter-spacing: 0; }
+@media (max-width: 1100px) { .grid5 { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 960px) { .menu { display: none; } .bloq { width: 150px; inset-inline-start: -70px; bottom: -30px; } }
+@media (max-width: 860px) {
+  .hero, .row { grid-template-columns: minmax(0, 1fr); }
+  h1 { font-size: clamp(32px, 9vw, 44px); letter-spacing: -1px; }
+  .wrap { padding: 0 20px; }
+  nav { flex-wrap: wrap; } .row.rev .txt { order: 0; }
+  .steps, .grid4, .grid3, .checks { grid-template-columns: 1fr; } .grid5 { grid-template-columns: 1fr 1fr; } .free-box { padding: 30px 22px; } .step { border-inline-end: 0; border-bottom: 1px solid var(--line); }
+  .stage { margin-top: 20px; } .phone { width: 260px; height: 530px; }
+  .bloq { width: 120px; inset-inline-start: -40px; }
+  .right .btn { display: none; }
+}
+/* FAQ et lien Instagram (16 déc.) */
+.narrow { max-width: 820px; }
+details { border: 1px solid var(--line); background: var(--bg2); border-radius: 16px; padding: 18px 22px; margin-bottom: 12px; }
+summary { cursor: pointer; font-weight: 800; font-size: 18px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; color: var(--v); font-size: 24px; line-height: 1; }
+details[open] summary::after { content: "−"; }
+details p { color: var(--soft); margin: 12px 0 0; }
+.insta { color: var(--soft); font-weight: 700; text-decoration: none; display: inline-block; margin-top: 18px; }
+.insta:hover { color: #fff; }
+</style>
+</head>
+<body>
+<div class="halo"></div>
+<div class="wrap">
+  <nav>
+    <a class="logo" href="index-es.html"><img src="img/logo.png" alt=""><span class="name">Bloq<span>Out</span></span></a>
+    <div class="menu"><a href="#free">Gratis</a><a href="#how">Cómo funciona</a><a href="#challenges">Retos</a><a href="#parents">Padres</a><a href="#faq">Preguntas</a><a href="help-es.html">Ayuda</a></div>
+    <div class="right">
+      <select aria-label="Idioma" onchange="try{localStorage.setItem('bloqout_site_lang',this.value)}catch(e){};location.href=this.value"><option value="index.html">English</option><option value="index-fr.html">Français</option><option value="index-es.html" selected>Español</option><option value="index-de.html">Deutsch</option><option value="index-it.html">Italiano</option><option value="index-pt.html">Português</option><option value="index-ru.html">Русский</option><option value="index-ar.html">العربية</option><option value="index-hi.html">हिन्दी</option></select>
+      <a class="btn" href="#get">Conseguir la app</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <div class="kicker">App gratis · sin cuenta · sin tarjeta</div>
+      <h1>¿Abrir TikTok?<br><span class="neon">Primero, 10 flexiones.</span></h1>
+      <p class="lead">BloqOut bloquea las apps en las que pierdes horas. Para abrir una, te la ganas con un reto rápido: ejercicio contado por la cámara, un reto de ingenio o unas palabras en un idioma nuevo.</p>
+      <div class="cta" id="get"><span class="btn">App Store · muy pronto</span><span class="btn line">▶ Google Play · muy pronto</span></div>
+      <div class="proof"><span>✓ Gratis, no es una prueba</span><span>✓ Sin crear cuenta</span><span>✓ En 9 idiomas</span></div>
+    </div>
+    <div class="stage">
+      <div class="phone"><div class="notch"></div>
+        <div class="screen">
+          <span class="lock">🔒 TikTok está bloqueado</span>
+          <div class="ring"><div><span><b>7</b><small>de 10 flexiones</small></span></div></div>
+          <div class="scr-t">¡Sigue! 💪</div>
+          <div class="scr-s">3 más para desbloquear 15 minutos</div>
+          <div class="scr-btn">Abandonar</div>
+        </div>
+      </div>
+      <img class="bloq" src="img/bloq.png" alt="Bloq">
+    </div>
+  </div>
+</div>
+
+<section id="free" class="free">
+  <div class="wrap">
+    <div class="free-box">
+      <div class="kicker">Gratis</div>
+      <h2 class="big">Gratis. No es una prueba.</h2>
+      <p class="sub">La versión gratis no tiene límite de tiempo. Las extensiones son un extra, nunca una obligación.</p>
+      <ul class="checks"><li>Bloquea hasta 3 apps o webs</li><li>Flexiones contadas por la cámara</li><li>Pasos, cálculo mental y más de 800 preguntas de cultura general</li><li>Franjas horarias, Bloquear ahora y Modo Focus</li><li>Modo Padres (iPhone)</li><li>Reto del día, racha y niveles</li></ul>
+      <p class="note">La versión gratis muestra algunos anuncios. Cualquier extensión los quita.</p>
+    </div>
+    <h3 class="h3">¿Quieres más? Extensiones, si te apetece</h3>
+    <p class="sub">Cada una te da además apps y webs ilimitadas, cero anuncios y 2 comodines al día.</p>
+    <div class="grid4"><div class="x"><div class="ic">🧩</div><b>Extensión Retos</b><span>Todos los ejercicios y todos los retos de ingenio.</span></div><div class="x"><div class="ic">🌍</div><b>Extensión Idioma</b><span>8 idiomas, del A1 al C2.</span></div><div class="x"><div class="ic">🏋️</div><b>Extensión Coach</b><span>Un programa de entrenamiento que se adapta a ti.</span></div><div class="x"><div class="ic">👑</div><b>Elite</b><span>Las tres. Prueba gratis de 7 días.</span></div></div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="kicker">Cómo funciona</div>
+    <h2>Tres formas de bloquear</h2>
+    <p class="sub">Para apps y para webs.</p>
+    <div class="grid3"><div class="x"><div class="ic">🔒</div><b>Con reto</b><span>¿Quieres la app? Supera un reto y gana minutos.</span></div><div class="x"><div class="ic">⏱️</div><b>Bloquear ahora</b><span>Bloqueado al momento, el tiempo que elijas.</span></div><div class="x"><div class="ic">🗓️</div><b>Franjas horarias</b><span>Bloqueado a ciertas horas: por la noche, en el trabajo, antes de dormir.</span></div></div>
+  </div>
+</section>
+
+<section id="challenges">
+  <div class="wrap">
+    <div class="kicker">Retos</div>
+    <h2>Moverte, pensar o aprender</h2>
+    <p class="sub">Tú decides lo que cuesta abrir cada app.</p>
+    <div class="row">
+      <div class="txt"><div class="kicker">Moverte</div><h2>Tu cámara es el entrenador.</h2><p class="sub">Deja el móvil, échate hacia atrás y a darle.</p><ul class="list"><li>Flexiones, sentadillas, burpees, plancha y mucho más</li><li>O camina: tus pasos también cuentan</li></ul></div>
+      <div class="tile">💪</div>
+    </div>
+    <div class="row rev">
+      <div class="txt"><div class="kicker">Pensar</div><h2>Despierta tu cerebro.</h2><p class="sub">Cambia el scroll automático por unos segundos de pensar de verdad.</p><ul class="list"><li>Cálculo mental, enigmas, anagramas, mates hasta bachillerato</li><li>Más de 800 preguntas de cultura general, cada una con su explicación</li></ul></div>
+      <div class="tile">🧠</div>
+    </div>
+    <div class="row">
+      <div class="txt"><div class="kicker">Aprender</div><h2>Un idioma nuevo, un desbloqueo cada vez.</h2><p class="sub">Inglés, español, alemán, italiano, ruso, árabe, hindi o portugués.</p><ul class="list"><li>Niveles del A1 al C2, con prueba de nivel</li><li>Pronunciación, preguntas de escucha y repasos</li></ul></div>
+      <div class="tile">🌍</div>
+    </div>
+    <div class="row rev">
+      <div class="txt"><div class="kicker">Entrenar</div><h2>Un coach en el bolsillo.</h2><p class="sub">Dale tu objetivo: prepara tu semana y luego se adapta.</p><ul class="list"><li>100 flexiones, 200 sentadillas, 50 burpees, 5 minutos de plancha</li><li>Las apps pueden seguir bloqueadas hasta la sesión del día</li></ul></div>
+      <div class="tile">🏋️</div>
+    </div>
+  </div>
+</section>
+
+<section id="parents" class="parents">
+  <div class="wrap">
+    <div class="row">
+      <div class="txt"><div class="kicker">Para padres</div><h2>Modo Padres: el tiempo de pantalla se gana.</h2><p class="sub">En el iPhone de tu hijo, BloqOut convierte el tiempo de pantalla en esfuerzo. Gratis.</p><ul class="list"><li>Ajustes protegidos con un código de 4 cifras</li><li>Tú eliges las apps y los retos</li><li>Con tu código, puedes quitar un bloqueo en curso</li></ul></div>
+      <div class="tile bloq-tile"><img src="img/bloq.png" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<section id="more">
+  <div class="wrap">
+    <h2>Y mucho más</h2>
+    <div class="grid3"><div class="x"><div class="ic">🎯</div><b>Modo Focus</b><span>Sin comodines, y tus bloqueos no se pueden suavizar.</span></div><div class="x"><div class="ic">⏳</div><b>Reserva de tiempo</b><span>Gana minutos por adelantado y úsalos en cualquier app bloqueada.</span></div><div class="x"><div class="ic">🔥</div><b>Racha y niveles</b><span>Mantén tu racha, sube de nivel, desbloquea títulos y temas.</span></div><div class="x"><div class="ic">😤</div><b>Los humores de Bloq</b><span>Orgulloso cuando juegas, mosqueado cuando te escaqueas.</span></div><div class="x"><div class="ic">📊</div><b>Progreso</b><span>Tu semana, tus récords y tus idiomas de un vistazo.</span></div><div class="x"><div class="ic">🤝</div><b>Reta a un amigo</b><span>Comparte tu victoria y reta a un amigo a superarla.</span></div></div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap narrow">
+    <h2>Preguntas</h2>
+    <details><summary>¿La cámara me graba?</summary><p>No. Las repeticiones se cuentan en tu móvil y nunca se graba ni se envía ningún vídeo. La única foto es tu foto de victoria, y se queda en tu móvil salvo que la compartas.</p></details><details><summary>¿De verdad es gratis?</summary><p>Sí. La versión gratis no tiene límite de tiempo. Muestra algunos anuncios; cualquier extensión los quita.</p></details><details><summary>¿iPhone o Android?</summary><p>Los dos. El Modo Padres solo está en iPhone por ahora.</p></details><details><summary>¿Necesito una cuenta?</summary><p>No. Tu progreso se queda en tu móvil, y puedes hacer una copia de seguridad para pasarlo a uno nuevo.</p></details><details><summary>¿Y si no puedo hacer flexiones?</summary><p>Elige otro reto: pasos, cálculo mental, cultura general o un idioma. Y cada día tienes un comodín para saltarte uno.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta-box">
+      <img src="img/bloq-fier.png" alt="">
+      <h2>Recupera tu tiempo.</h2>
+      <p class="sub">Gratis en iPhone y Android. Muy pronto.</p>
+      <a class="btn" href="#get">Conseguir la app</a>
+      <p><a class="insta" href="https://www.instagram.com/bloqout.off/">📸 Síguenos en Instagram · @bloqout.off</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><a href="privacy-es.html">Privacidad</a><a href="terms-es.html">Condiciones</a><a href="help-es.html">Ayuda</a><a href="legal.html">Aviso legal</a><a href="https://www.instagram.com/bloqout.off/">Instagram</a></div>
+    <div><a href="mailto:contact@bloqout.com">contact@bloqout.com</a> · © 2026 BloqOut</div>
+  </div>
+</footer>
+</body>
+</html>
