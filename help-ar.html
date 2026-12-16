@@ -4,41 +4,57 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>المساعدة — BloqOut</title>
+  <link rel="icon" href="img/favicon.png">
   <style>
-    :root { color-scheme: dark; }
+    /* Style du site (16 déc., demande de Ralph : l'aide au même style que la page d'accueil, néon violet #b026ff) */
+    :root { color-scheme: dark; --v: #b026ff; --v2: #cf8dff; --bg: #0a0710; --bg2: #120e19; --line: #241c31; --txt: #f1eef6; --soft: #a39cb0; }
     * { box-sizing: border-box; }
     body {
-      margin: 0; background: #000; color: #d8d8d8;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Devanagari", "Noto Sans Arabic", Helvetica, Arial, sans-serif;
-      line-height: 1.6; padding: 40px 20px;
+      margin: 0; background: var(--bg); color: #ddd6e8; position: relative; overflow-x: hidden;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Noto Sans", "Noto Sans Devanagari", "Noto Sans Arabic", Helvetica, Arial, sans-serif;
+      line-height: 1.6; padding: 0 20px 40px;
     }
-    main { max-width: 720px; margin: 0 auto; }
-    h1 { color: #fff; font-size: 1.8rem; margin: .4em 0 .6em; }
-    h2 { color: #00ffcc; font-size: 1.15rem; margin: 1.8em 0 .5em; }
+    .halo { position: absolute; inset: -260px 0 auto 0; height: 900px; background: radial-gradient(circle at 50% 30%, rgba(176,38,255,0.34), rgba(110,20,170,0.12) 30%, transparent 60%); pointer-events: none; }
+    main { max-width: 760px; margin: 0 auto; position: relative; }
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 21px; color: #fff; text-decoration: none; }
+    .logo img { width: 36px; height: 36px; border-radius: 10px; }
+    .logo .name span { color: var(--v); text-shadow: 0 0 16px var(--v); }
+    h1 { color: #fff; font-size: clamp(32px, 6vw, 46px); line-height: 1.1; margin: .2em 0 .6em; font-weight: 900; letter-spacing: -1px; text-shadow: 0 0 6px rgba(255,255,255,.6), 0 0 22px var(--v), 0 0 50px var(--v); }
+    h2 { color: var(--v2); font-size: .82rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; margin: 2.2em 0 .7em; }
     h3 { color: #fff; font-size: 1rem; margin: 1.1em 0 .2em; }
     p { margin: 0; }
-    a { color: #00ffcc; word-break: break-word; }
-    .back { display: inline-block; margin-bottom: 24px; color: #888; text-decoration: none; }
-    .back:hover { color: #00ffcc; }
-    .langs { color: #888; font-size: .9rem; margin-bottom: 8px; }
-    .langs a { color: #888; margin-inline-end: 10px; }
-    .langs a.on { color: #00ffcc; font-weight: 700; }
+    a { color: var(--v2); word-break: break-word; }
+    .back { color: var(--soft); text-decoration: none; font-weight: 600; font-size: .95rem; }
+    .back:hover { color: #fff; }
+    .langs { color: var(--soft); font-size: .9rem; margin-bottom: 14px; }
+    .langs a { color: var(--soft); margin-inline-end: 10px; text-decoration: none; }
+    .langs a.on { color: #fff; font-weight: 800; text-shadow: 0 0 12px var(--v); }
     input[type=search] {
-      width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid #333;
-      background: #111; color: #fff; font-size: 1rem; font-family: inherit;
+      width: 100%; padding: 15px 18px; border-radius: 14px; border: 1px solid var(--v);
+      background: var(--bg2); color: #fff; font-size: 1.05rem; font-family: inherit; box-shadow: 0 0 24px rgba(176,38,255,0.25); outline: none;
     }
-    details { background: #0d0d0d; border: 1px solid #222; border-radius: 12px; margin: 8px 0; }
-    summary { cursor: pointer; padding: 14px 16px; color: #fff; font-weight: 600; list-style-position: inside; }
-    details[open] summary { border-bottom: 1px solid #222; }
-    .body { padding: 2px 16px 16px; }
-    .os { font-size: .75rem; color: #000; background: #00ffcc; border-radius: 6px; padding: 1px 6px; font-weight: 700; vertical-align: middle; }
-    .none { color: #888; display: none; margin-top: 16px; }
-    footer { margin-top: 40px; color: #888; border-top: 1px solid #222; padding-top: 16px; }
+    input[type=search]:focus { box-shadow: 0 0 34px rgba(176,38,255,0.55); }
+    details { background: var(--bg2); border: 1px solid var(--line); border-radius: 16px; margin: 10px 0; transition: border-color .2s; }
+    details:hover, details[open] { border-color: #4a2a6e; }
+    summary { cursor: pointer; padding: 16px 18px; color: #fff; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 14px; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--v); font-size: 22px; line-height: 1; font-weight: 400; }
+    details[open] summary::after { content: "−"; }
+    details[open] summary { border-bottom: 1px solid var(--line); }
+    .body { padding: 4px 18px 18px; }
+    .os { font-size: .72rem; color: #fff; background: var(--v); border-radius: 6px; padding: 1px 7px; font-weight: 800; vertical-align: middle; }
+    .none { color: var(--soft); display: none; margin-top: 16px; }
+    footer { margin-top: 48px; color: var(--soft); border-top: 1px solid var(--line); padding-top: 18px; }
   </style>
 </head>
 <body>
+<div class="halo"></div>
 <main>
-  <a class="back" href="./index.html">رجوع</a>
+  <div class="top">
+    <a class="logo" href="./index.html"><img src="img/logo.png" alt=""><span class="name">Bloq<span>Out</span></span></a>
+    <a class="back" href="./index.html">رجوع</a>
+  </div>
   <div class="langs"><a href="./help.html" hreflang="fr">Français</a> <a href="./help-en.html" hreflang="en">English</a> <a href="./help-es.html" hreflang="es">Español</a> <a href="./help-de.html" hreflang="de">Deutsch</a> <a href="./help-it.html" hreflang="it">Italiano</a> <a href="./help-ru.html" hreflang="ru">Русский</a> <a class="on" href="./help-ar.html" hreflang="ar">العربية</a> <a href="./help-hi.html" hreflang="hi">हिन्दी</a> <a href="./help-pt.html" hreflang="pt">Português</a></div>
   <h1>❓ المساعدة</h1>
   <input type="search" id="q" placeholder="ابحث: جوكر، كاميرا، موقع…" aria-label="ابحث: جوكر، كاميرا، موقع…">
